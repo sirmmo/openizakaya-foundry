@@ -1,0 +1,71 @@
+{
+  "id": "openizakaya",
+  "title": "OpenIzakaya: Tavern Evenings",
+  "description": "Run a tavern evening with a story under it. The GM's Tavern window runs OpenIzakaya's GM runner: regulars come in and are seated, talk can be overheard from some seats and not others, each player character keeps a notebook of what they heard, notes fit together into questions, and the next beat says what to do and why. What the table hears goes to the chat, what one character overhears is whispered to their player, and what only the GM should know stays with the GM. Players move their tokens onto seats and ask for what their characters do from a small window. Comes with The Crooked Milestone (CC BY 4.0), an inn at a crossroads with five regulars and four evenings, in English and Italian. Works with any system; optional hints for 5e-compatible games via the SRD 5.2.1.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Marco Montanari",
+      "url": "https://github.com/sirmmo",
+      "discord": "sirmmo#0100"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/openizakaya.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    },
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "languages/it.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "taverns",
+      "label": "OpenIzakaya: Taverns",
+      "path": "packs/taverns",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "TRUSTED": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "socket": true,
+  "relationships": {
+    "recommends": [
+      {
+        "id": "tabula-foundry",
+        "type": "module",
+        "reason": "Writes the evening to the party's Tabula log too, so players on AOTM's sheets share it (needs the tavern hook described in the README)."
+      },
+      {
+        "id": "ofm-map-canvas",
+        "type": "module",
+        "reason": "Makes scenes from OpenIzakaya venues and the other OFM games."
+      }
+    ]
+  },
+  "url": "https://github.com/sirmmo/openizakaya-foundry",
+  "manifest": "https://github.com/sirmmo/openizakaya-foundry/releases/latest/download/module.json",
+  "download": "https://github.com/sirmmo/openizakaya-foundry/releases/latest/download/module.zip",
+  "bugs": "https://github.com/sirmmo/openizakaya-foundry/issues",
+  "readme": "README.md",
+  "changelog": "CHANGELOG.md",
+  "license": "LICENSE"
+}

@@ -1,0 +1,86 @@
+<div class="oiz oiz-player oiz-scroll">
+  {{#if none}}
+  <section class="oiz-section">
+    <h2>{{localize "OIZ.Player.Title"}}</h2>
+    <p class="oiz-hint">{{localize "OIZ.Player.None"}}</p>
+  </section>
+  {{else}}
+  {{#if tabs.length}}
+  <nav class="oiz-row oiz-tabs">{{#each tabs}}<button type="button" data-action="pick" data-pc="{{pc}}" {{#if on}}aria-pressed="true"{{/if}}>{{name}}</button>{{/each}}</nav>
+  {{/if}}
+  <div data-pc="{{pc}}">
+    <header class="oiz-top">
+      <h2>{{name}}</h2>
+      <p>{{title}}{{#if open}} · {{localize "OIZ.Player.Evening" n=evening}} · {{clock}}{{/if}}</p>
+      {{#if open}}<p>{{#if where}}{{localize "OIZ.Player.SeatAt" where=where}}{{else}}{{localize "OIZ.Player.Standing"}}{{/if}} · {{localize "OIZ.Player.Attention" n=attention}}</p>{{else}}<p class="oiz-hint">{{localize "OIZ.Player.Closed"}}</p>{{/if}}
+    </header>
+
+    {{#if pending.length}}
+    <section class="oiz-section oiz-urgent">
+      <h3>{{localize "OIZ.Player.Waiting"}}</h3>
+      {{#each pending}}<p class="oiz-line">{{text}}</p>{{/each}}
+    </section>
+    {{/if}}
+
+    {{#if open}}
+    <section class="oiz-section">
+      <h3><i class="fa-solid fa-ear-listen" inert></i> {{localize "OIZ.Player.Overhear"}}</h3>
+      {{#each overhear}}
+      <div class="oiz-item"><span><strong>{{between}}</strong>: {{teaser}} <small>{{localize "OIZ.GM.Until" t=until}}</small></span>
+        {{#if can}}<button type="button" data-action="send" data-pc="{{../pc}}" data-cmd='{{cmd}}'>{{localize "OIZ.Player.Listen"}}</button>{{else}}<small>{{#if heard}}{{localize "OIZ.Player.Heard"}}{{/if}}</small>{{/if}}</div>
+      {{else}}
+      <p class="oiz-hint">{{localize "OIZ.Player.NothingHere"}}</p>
+      {{/each}}
+      {{#if noAttention}}<p class="oiz-hint">{{localize "OIZ.Player.NoAttention"}}</p>{{/if}}
+    </section>
+
+    {{#if asks.length}}
+    <section class="oiz-section">
+      <h3><i class="fa-solid fa-circle-question" inert></i> {{localize "OIZ.Player.Questions"}}</h3>
+      {{#each asks}}<div class="oiz-item"><span><strong>{{who}}</strong>: {{text}}</span><button type="button" data-action="send" data-pc="{{../pc}}" data-cmd='{{cmd}}'>{{localize "OIZ.Player.Ask"}}</button></div>{{/each}}
+    </section>
+    {{/if}}
+    {{/if}}
+
+    <section class="oiz-section">
+      <h3><i class="fa-solid fa-book-open" inert></i> {{localize "OIZ.Player.Notes"}}</h3>
+      {{#each notes}}<p class="oiz-line">{{#if subject}}<em>{{subject}}</em>: {{/if}}{{text}}</p>{{else}}<p class="oiz-hint">{{localize "OIZ.Player.NoNotes"}}</p>{{/each}}
+      {{#each canJoin}}<div class="oiz-item oiz-fit"><span><i class="fa-solid fa-link" inert></i> {{localize "OIZ.Player.FitsHint"}}<br><small>{{parts}}</small></span><button type="button" data-action="send" data-pc="{{../pc}}" data-cmd='{{cmd}}'>{{localize "OIZ.Player.Join"}}</button></div>{{/each}}
+      {{#each joined}}<p class="oiz-line"><i class="fa-solid fa-check" inert></i> {{text}}</p>{{/each}}
+    </section>
+
+    {{#if canTell}}
+    <section class="oiz-section">
+      <h3><i class="fa-solid fa-comment" inert></i> {{localize "OIZ.Player.Tell"}}</h3>
+      <div class="oiz-form">
+        <select name="to">{{#each others}}<option value="{{id}}">{{name}}</option>{{/each}}</select>
+        <select name="note">{{#each notes}}<option value="{{id}}">{{text}}</option>{{/each}}</select>
+        <button type="button" data-action="tell">{{localize "OIZ.Player.Tell"}}</button>
+      </div>
+    </section>
+    {{/if}}
+
+    {{#if open}}
+    <section class="oiz-section">
+      <h3><i class="fa-solid fa-mug-saucer" inert></i> {{localize "OIZ.Player.Order"}}</h3>
+      <div class="oiz-form"><select name="item">{{#each menu}}<option value="{{value}}">{{label}}</option>{{/each}}</select>
+        <button type="button" data-action="order">{{localize "OIZ.Player.Order"}}</button></div>
+    </section>
+
+    <section class="oiz-section">
+      <h3><i class="fa-solid fa-chair" inert></i> {{localize "OIZ.Player.SitElsewhere"}}</h3>
+      <p class="oiz-hint">{{localize "OIZ.Player.SitHint"}}</p>
+      <div class="oiz-form"><select name="area">{{#each areas}}<option value="{{id}}" {{#if here}}selected{{/if}}>{{name}}</option>{{/each}}<option value="">{{localize "OIZ.Player.Stand"}}</option></select>
+        <button type="button" data-action="sit">{{localize "OIZ.Player.Sit"}}</button></div>
+    </section>
+    {{/if}}
+
+    <section class="oiz-section">
+      <h3><i class="fa-solid fa-coins" inert></i> {{localize "OIZ.Player.Bill"}}</h3>
+      {{#each bill.lines}}<p class="oiz-line">{{name}}: {{coins}}</p>{{/each}}
+      <p><strong>{{localize "OIZ.Player.Total" sum=bill.coins}}</strong></p>
+      {{#if hasBill}}<button type="button" data-action="send" data-pc="{{pc}}" data-cmd='{{payCmd}}'>{{localize "OIZ.Player.Pay"}}</button>{{/if}}
+    </section>
+  </div>
+  {{/if}}
+</div>

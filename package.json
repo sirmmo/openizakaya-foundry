@@ -1,0 +1,26 @@
+{
+  "name": "openizakaya-foundry",
+  "version": "0.1.0",
+  "description": "OpenIzakaya: Tavern Evenings — OpenIzakaya's GM runner in Foundry VTT",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node tools/build-adventure.mjs",
+    "check": "node tools/build-adventure.mjs --check",
+    "pack": "node tools/pack.mjs",
+    "vendor": "sh tools/vendor-openizakaya.sh"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.5",
+    "handlebars": "4.7.8"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sirmmo/openizakaya-foundry.git"
+  }
+}

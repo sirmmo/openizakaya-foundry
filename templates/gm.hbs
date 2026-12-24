@@ -1,0 +1,177 @@
+<div class="oiz oiz-gm oiz-scroll">
+  {{#unless isRunner}}
+  <p class="oiz-note"><i class="fa-solid fa-circle-info" inert></i> {{#if noGM}}{{localize "OIZ.Notify.NoGM"}}{{else}}{{localize "OIZ.GM.RunsOn" name=runnerName}}{{/if}}</p>
+  {{/unless}}
+
+  {{#unless tavern}}
+  <section class="oiz-section">
+    <h2>{{localize "OIZ.GM.OpenTitle"}}</h2>
+    <p class="oiz-hint">{{localize "OIZ.GM.OpenHint"}}</p>
+    <div class="oiz-form">
+      <label>{{localize "OIZ.GM.Tavern"}}
+        <select name="tavern">{{#each taverns}}<option value="{{id}}">{{title}}</option>{{/each}}</select>
+      </label>
+      <label>{{localize "OIZ.GM.Language"}}
+        <select name="lang">{{#each langs}}<option value="{{id}}" {{#if on}}selected{{/if}}>{{name}}</option>{{/each}}</select>
+      </label>
+      <label>{{localize "OIZ.GM.Seed"}}
+        <input type="text" name="seed" value="{{seed}}" maxlength="64">
+      </label>
+      <p class="oiz-hint">{{localize "OIZ.GM.SeedHint"}}</p>
+      <label class="oiz-check"><input type="checkbox" name="system" {{#if hints}}checked{{/if}}> {{localize "OIZ.GM.Hints"}}</label>
+      <p class="oiz-hint">{{localize "OIZ.GM.HintsHint"}}</p>
+      <fieldset>
+        <legend>{{localize "OIZ.GM.WhoComes"}}</legend>
+        {{#each candidates}}
+        <label class="oiz-check"><input type="checkbox" name="actor" value="{{id}}" checked> {{name}} <small>{{owners}}</small></label>
+        {{else}}
+        <p class="oiz-hint">{{localize "OIZ.GM.NoCandidates"}}</p>
+        {{/each}}
+      </fieldset>
+      <button type="button" class="oiz-main" data-action="openTavern" {{#unless isRunner}}disabled{{/unless}}><i class="fa-solid fa-door-open" inert></i> {{localize "OIZ.GM.Open"}}</button>
+    </div>
+  </section>
+  <section class="oiz-section">
+    <h3>{{localize "OIZ.GM.Setup"}}</h3>
+    <p class="oiz-hint">{{localize "OIZ.GM.SetupHint"}}</p>
+    <div class="oiz-row">
+      {{#if canImport}}
+      <button type="button" data-action="importAdventure" data-lang="en"><i class="fa-solid fa-map" inert></i> {{localize "OIZ.GM.ImportEn"}}</button>
+      <button type="button" data-action="importAdventure" data-lang="it"><i class="fa-solid fa-map" inert></i> {{localize "OIZ.GM.ImportIt"}}</button>
+      <button type="button" data-action="addCast"><i class="fa-solid fa-users" inert></i> {{localize "OIZ.GM.AddCast"}}</button>
+      {{else}}
+      <p class="oiz-hint">{{localize "OIZ.GM.NoPack"}}</p>
+      {{/if}}
+    </div>
+    <p class="oiz-hint">{{localize "OIZ.Bridge.Label"}}: {{bridge.label}}</p>
+  </section>
+  {{else}}
+
+  <header class="oiz-top">
+    <h2>{{tavern.title}}</h2>
+    <p>{{#if ctx.open}}{{localize "OIZ.Player.Evening" n=ctx.evening.n}} · {{ctx.clock}}{{#if ctx.evening.event}} · {{ctx.evening.event}}{{/if}}{{else}}{{localize "OIZ.GM.NoEvening"}}{{/if}}</p>
+    <p class="oiz-hint">{{localize "OIZ.GM.Party"}}: {{tavern.party}} · {{localize "OIZ.GM.Seed"}}: <code>{{tavern.seed}}</code>{{#if tavern.system}} · {{tavern.system}}{{/if}}</p>
+  </header>
+
+  {{#if ctx.choice}}
+  <section class="oiz-section oiz-urgent">
+    <h3><i class="fa-solid fa-code-branch" inert></i> {{localize "OIZ.GM.Choice"}} <small>{{ctx.choice.scene}}</small></h3>
+    <p class="oiz-hint">{{localize "OIZ.GM.ChoiceHint" names=ctx.choice.heardBy}}</p>
+    {{#each ctx.choice.options}}
+    <button type="button" class="oiz-option" data-action="cmd" data-cmd='{"c":"choose","option":"{{id}}"}'><strong>{{n}}.</strong> {{text}} <small>{{tag}}</small></button>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  {{#if ctx.requests.length}}
+  <section class="oiz-section oiz-urgent">
+    <h3><i class="fa-solid fa-hand" inert></i> {{localize "OIZ.GM.Requests"}}</h3>
+    {{#each ctx.requests}}
+    <div class="oiz-item"><span>{{text}} <small>({{userName}})</small></span>
+      <span class="oiz-row"><button type="button" data-action="accept" data-id="{{id}}"><i class="fa-solid fa-check" inert></i> {{localize "OIZ.GM.Accept"}}</button><button type="button" data-action="refuse" data-id="{{id}}"><i class="fa-solid fa-xmark" inert></i> {{localize "OIZ.GM.Refuse"}}</button></span></div>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  {{#if ctx.open}}
+  <section class="oiz-section oiz-next">
+    <h3><i class="fa-solid fa-lightbulb" inert></i> {{localize "OIZ.GM.NextBeat"}}</h3>
+    <p class="oiz-do"><code>{{ctx.suggestion.do}}</code> {{ctx.suggestion.args}}</p>
+    <p class="oiz-why">{{ctx.suggestion.why}}</p>
+    {{#if ctx.suggestion.cmd}}<button type="button" class="oiz-main" data-action="cmd" data-cmd='{{ctx.suggestion.cmd}}'><i class="fa-solid fa-play" inert></i> {{localize "OIZ.GM.DoIt"}}</button>{{/if}}
+    {{#if ctx.suggestion.alternatives.length}}
+    <details><summary>{{localize "OIZ.GM.Alternatives"}}</summary>
+      {{#each ctx.suggestion.alternatives}}
+      <div class="oiz-item"><span><code>{{do}}</code> {{args}} — {{why}}</span>{{#if cmd}}<button type="button" data-action="cmd" data-cmd='{{cmd}}'>{{localize "OIZ.GM.DoIt"}}</button>{{/if}}</div>
+      {{/each}}
+    </details>
+    {{/if}}
+  </section>
+
+  <section class="oiz-section">
+    <h3><i class="fa-solid fa-clock" inert></i> {{localize "OIZ.GM.Time"}}</h3>
+    <div class="oiz-row">
+      <button type="button" data-action="cmd" data-cmd='{"c":"advance","minutes":10}'>+10′</button>
+      <button type="button" data-action="cmd" data-cmd='{"c":"advance","minutes":30}'>+30′</button>
+      <button type="button" data-action="cmd" data-cmd='{"c":"advance","to":"next"}'>{{localize "OIZ.GM.UntilNext"}}</button>
+      <button type="button" data-action="cmd" data-cmd='{"c":"advance","to":"end"}'>{{localize "OIZ.GM.ToClosing"}}</button>
+    </div>
+  </section>
+
+  {{#if ctx.checks.length}}
+  <section class="oiz-section">
+    <h3><i class="fa-solid fa-dice-d20" inert></i> {{localize "OIZ.GM.Checks"}}</h3>
+    <p class="oiz-hint">{{#if dnd5e}}{{localize "OIZ.GM.ChecksHint5e"}}{{else}}{{localize "OIZ.GM.ChecksHint"}}{{/if}}</p>
+    {{#each ctx.checks}}
+    <div class="oiz-item"><span><strong>DC {{dc}} {{label}}</strong> — {{reveals}} <small>{{at}}</small></span>
+      {{#if canRoll}}<span class="oiz-row">{{#each pcs}}<button type="button" data-action="askRoll" data-i="{{../i}}" data-pc="{{pc}}">{{localize "OIZ.GM.AskRoll" name=name}}</button>{{/each}}</span>{{/if}}</div>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  <section class="oiz-section">
+    <h3><i class="fa-solid fa-users" inert></i> {{localize "OIZ.GM.Party"}}</h3>
+    <table class="oiz-table"><thead><tr><th>{{localize "OIZ.GM.Name"}}</th><th>{{localize "OIZ.GM.Seat"}}</th><th>{{localize "OIZ.GM.Attention"}}</th><th>{{localize "OIZ.GM.Moments"}}</th><th>{{localize "OIZ.GM.Tab"}}</th><th></th></tr></thead>
+      <tbody>{{#each ctx.party}}<tr><td>{{name}}</td><td>{{seat}} <small>{{area}}</small></td><td>{{attention}}</td><td>{{moments}}</td><td>{{tab}}</td><td><button type="button" data-action="cmd" data-cmd='{"c":"settle","pc":"{{pc}}"}' title="{{localize "OIZ.GM.Settle"}}"><i class="fa-solid fa-coins" inert></i></button></td></tr>{{/each}}</tbody>
+    </table>
+  </section>
+
+  {{#if ctx.stories.length}}
+  <section class="oiz-section">
+    <h3><i class="fa-solid fa-book" inert></i> {{localize "OIZ.GM.Stories"}}</h3>
+    {{#each ctx.stories}}
+    <div class="oiz-item"><span>{{who}} <small>{{story}} {{beat}}</small></span><button type="button" data-action="cmd" data-cmd='{"c":"story","story":"{{story}}"}'>{{localize "OIZ.GM.Play"}}</button></div>
+    {{/each}}
+  </section>
+  {{/if}}
+
+  {{#if ctx.talk.length}}
+  <section class="oiz-section">
+    <h3><i class="fa-solid fa-comments" inert></i> {{localize "OIZ.GM.Talk"}}</h3>
+    {{#each ctx.talk}}<div class="oiz-item"><span><strong>{{between}}</strong> <small>{{conv}}, {{localize "OIZ.GM.Until" t=until}}</small><br>{{localize "OIZ.GM.Audible"}}: {{audible}}{{#if heardBy}} · {{localize "OIZ.GM.HeardBy"}}: {{heardBy}}{{/if}}</span></div>{{/each}}
+  </section>
+  {{/if}}
+
+  <section class="oiz-section">
+    <h3><i class="fa-solid fa-chair" inert></i> {{localize "OIZ.GM.InRoom"}}</h3>
+    {{#each ctx.inRoom}}<div class="oiz-item"><span>{{name}} <small>{{seat}} {{area}} · {{leaves}}</small></span></div>{{else}}<p class="oiz-hint">{{localize "OIZ.GM.Empty"}}</p>{{/each}}
+    {{#if ctx.coming.length}}<details><summary>{{localize "OIZ.GM.Coming"}}</summary>{{#each ctx.coming}}<div class="oiz-item"><span>{{name}} <small>{{at}} {{beat}}</small></span></div>{{/each}}</details>{{/if}}
+  </section>
+
+  {{#if ctx.hooks.length}}
+  <section class="oiz-section">
+    <h3><i class="fa-solid fa-anchor" inert></i> {{localize "OIZ.GM.Hooks"}}</h3>
+    {{#each ctx.hooks}}
+    <div class="oiz-item oiz-col"><span><strong>{{title}}</strong>{{#if decision}} <small>· {{decision}}</small>{{/if}}<br>{{pitch}}<br><em>{{gm}}</em></span>
+      <span class="oiz-row"><button type="button" data-action="cmd" data-note="ask" data-cmd='{"c":"decide","hook":"{{id}}","choice":"taken"}'>{{localize "OIZ.GM.Taken"}}</button><button type="button" data-action="cmd" data-cmd='{"c":"decide","hook":"{{id}}","choice":"refused"}'>{{localize "OIZ.GM.Refused"}}</button><button type="button" data-action="cmd" data-cmd='{"c":"decide","hook":"{{id}}","choice":"later"}'>{{localize "OIZ.GM.Later"}}</button></span></div>
+    {{/each}}
+  </section>
+  {{/if}}
+  {{/if}}
+
+  <section class="oiz-section oiz-truths">
+    <h3><i class="fa-solid fa-eye" inert></i> {{localize "OIZ.GM.Truths"}}</h3>
+    <details><summary>{{localize "OIZ.GM.Undercurrent"}}</summary><p>{{ctx.undercurrent}}</p></details>
+    <details><summary>{{localize "OIZ.GM.Rumours"}} ({{ctx.rumours.length}})</summary>
+      {{#each ctx.rumours}}<div class="oiz-item"><span><strong class="oiz-truth-{{truth}}">{{truth}}</strong> {{text}}<br><em>{{behind}}</em> <small>{{knownBy}}</small></span></div>{{else}}<p class="oiz-hint">{{localize "OIZ.GM.NoRumours"}}</p>{{/each}}
+    </details>
+    <details><summary>{{localize "OIZ.GM.Arcs"}}</summary>
+      {{#each ctx.arcs}}<div class="oiz-item"><span><strong>{{name}}</strong> <small>{{stage}} · {{outcome}}{{#if here}} · {{localize "OIZ.GM.Here"}}{{/if}}</small><br>{{localize "OIZ.GM.NextFor"}}: {{next}}<br><em>{{secret}}</em></span></div>{{/each}}
+    </details>
+    {{#if ctx.levers.length}}<details><summary>{{localize "OIZ.GM.Levers"}}</summary>{{#each ctx.levers}}<div class="oiz-item"><span><strong>{{title}}</strong> — {{text}}</span></div>{{/each}}</details>{{/if}}
+    {{#if ctx.recent.length}}<details><summary>{{localize "OIZ.GM.Recent"}}</summary>{{#each ctx.recent}}<p class="oiz-line">{{this}}</p>{{/each}}</details>{{/if}}
+    <p class="oiz-hint">{{localize "OIZ.GM.JournalHint"}}</p>
+  </section>
+
+  <section class="oiz-section oiz-row">
+    {{#if ctx.open}}
+    <button type="button" data-action="closeEvening"><i class="fa-solid fa-moon" inert></i> {{localize "OIZ.GM.CloseEvening"}}</button>
+    {{else}}
+    <button type="button" class="oiz-main" data-action="cmd" data-cmd='{"c":"open"}'><i class="fa-solid fa-door-open" inert></i> {{localize "OIZ.GM.OpenEvening" n=ctx.next}}</button>
+    <button type="button" data-action="closeTavern"><i class="fa-solid fa-box-archive" inert></i> {{localize "OIZ.GM.CloseTavern"}}</button>
+    {{/if}}
+    <button type="button" data-action="credits"><i class="fa-solid fa-scroll" inert></i> {{localize "OIZ.GM.Credits"}}</button>
+  </section>
+  <p class="oiz-hint">{{localize "OIZ.Bridge.Label"}}: {{bridge.label}}</p>
+  {{/unless}}
+</div>

@@ -1,0 +1,1810 @@
+{
+ "_id": "4OSeO2rWokZyNK1Z",
+ "_key": "!adventures!4OSeO2rWokZyNK1Z",
+ "name": "The Crooked Milestone",
+ "img": "modules/openizakaya/assets/milestone/venue-en.svg",
+ "caption": "A tavern evening with a story under it, for any system.",
+ "description": "<p>The Crooked Milestone: an inn built around an old milestone at a crossroads, in a market town of any fantasy world. Twenty seats in seven places (the hearth bench, the long table, the counter, two booths, the gallery, the yard); ale, cider and mead from the cask or the cellar, and apple must, teas and infusions beside them; five regulars whose stories meet in one thing nobody in town says aloud. Four evenings. Written to be run at a tabletop by a game master (or an AI) with the GM runner (hosts/gm/, docs/GM.md), each player character a listener; it also plays in the web host, with the keeper as the player. data/gm.json is the game master&#39;s layer: what is true, the hooks, the levers, the optional rules hints.</p><p>The Crooked Milestone, by Marco Montanari. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); github.com/sirmmo/openizakaya.</p><p>Works with any system; optional hints for 5e-compatible games via the SRD 5.2.1.</p><p>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.</p>",
+ "sort": 0,
+ "actors": [],
+ "combats": [],
+ "items": [],
+ "tables": [],
+ "macros": [],
+ "cards": [],
+ "playlists": [],
+ "scenes": [
+  {
+   "_id": "kKkMgqOc4irR22AR",
+   "name": "The Crooked Milestone",
+   "navName": "The Crooked Milestone",
+   "folder": "WY79tmfw0OmQ4Waq",
+   "sort": 0,
+   "active": false,
+   "navigation": true,
+   "navOrder": 0,
+   "background": {
+    "src": "modules/openizakaya/assets/milestone/venue-en.svg"
+   },
+   "foreground": null,
+   "thumb": null,
+   "width": 1800,
+   "height": 1200,
+   "padding": 0,
+   "backgroundColor": "#1b1410",
+   "initial": {
+    "x": 900,
+    "y": 600,
+    "scale": 0.75
+   },
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "exploration": false
+   },
+   "environment": {
+    "darknessLevel": 0.25,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "journal": "QOCWMSDfyasIQpc3",
+   "journalEntryPage": null,
+   "walls": [
+    {
+     "_id": "iMZUnFNpKYFtU8TH",
+     "c": [
+      600,
+      1000,
+      700,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "door"
+      }
+     }
+    },
+    {
+     "_id": "Ee40VW28c2fJzALc",
+     "c": [
+      1400,
+      150,
+      1400,
+      250
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "door"
+      }
+     }
+    },
+    {
+     "_id": "kYnQwexfS0gtbSrB",
+     "c": [
+      100,
+      100,
+      1400,
+      100
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "Wch80xulq9lOSxgn",
+     "c": [
+      100,
+      100,
+      100,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "qCZL6dSj6Hv39UTz",
+     "c": [
+      100,
+      1000,
+      600,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "OKSVH5ze26tkQabH",
+     "c": [
+      700,
+      1000,
+      1400,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "2qdKRW6k8E935Yil",
+     "c": [
+      1400,
+      100,
+      1400,
+      150
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "qSOyCMUdUosMQZb5",
+     "c": [
+      1400,
+      250,
+      1400,
+      500
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "iINt4agwC0ZDNvQs",
+     "c": [
+      1400,
+      600,
+      1400,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "sk2ri4vS0KCHKhCO",
+     "c": [
+      1400,
+      500,
+      1400,
+      600
+     ],
+     "move": 20,
+     "sight": 0,
+     "light": 0,
+     "sound": 10,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "window"
+      }
+     }
+    },
+    {
+     "_id": "eSAOLb00m8W0dxDU",
+     "c": [
+      400,
+      220,
+      1000,
+      220
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 0,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "fence"
+      }
+     }
+    },
+    {
+     "_id": "K8Q7IS1pg8INCSHn",
+     "c": [
+      1100,
+      700,
+      1400,
+      700
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "MO84BYuWWe6pjvUt",
+     "c": [
+      1100,
+      700,
+      1100,
+      800
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "oKkgBl0nGYLiYbjI",
+     "c": [
+      1150,
+      100,
+      1150,
+      280
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "WqzNLFul0oR7rBvp",
+     "c": [
+      300,
+      1000,
+      400,
+      1000
+     ],
+     "move": 20,
+     "sight": 0,
+     "light": 0,
+     "sound": 10,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "window"
+      }
+     }
+    },
+    {
+     "_id": "0wksrrdNcQxHPqBV",
+     "c": [
+      900,
+      1000,
+      1000,
+      1000
+     ],
+     "move": 20,
+     "sight": 0,
+     "light": 0,
+     "sound": 10,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "window"
+      }
+     }
+    }
+   ],
+   "lights": [
+    {
+     "_id": "4GOQzk2bYcVEY7uE",
+     "x": 160,
+     "y": 500,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ff8a30",
+      "alpha": 0.35,
+      "animation": {
+       "type": "torch",
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "fire"
+      }
+     }
+    },
+    {
+     "_id": "YCCtyp3YaosOVhoY",
+     "x": 650,
+     "y": 470,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ffd08a",
+      "alpha": 0.35,
+      "animation": {
+       "type": null,
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "lantern"
+      }
+     }
+    },
+    {
+     "_id": "cKMWnmD7AQ9ultk9",
+     "x": 1140,
+     "y": 490,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ffd08a",
+      "alpha": 0.35,
+      "animation": {
+       "type": null,
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "lantern"
+      }
+     }
+    },
+    {
+     "_id": "4kVkxLZvcOAXF7Ki",
+     "x": 1260,
+     "y": 860,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 4.9,
+      "dim": 9.8,
+      "color": "#ffc870",
+      "alpha": 0.25,
+      "animation": {
+       "type": "torch",
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "candle"
+      }
+     }
+    },
+    {
+     "_id": "0SinHaeTKCmjSucK",
+     "x": 1290,
+     "y": 190,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 4.9,
+      "dim": 9.8,
+      "color": "#ffc870",
+      "alpha": 0.25,
+      "animation": {
+       "type": "torch",
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "candle"
+      }
+     }
+    },
+    {
+     "_id": "SaYEp40mG8CsvLiP",
+     "x": 1560,
+     "y": 180,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ffd08a",
+      "alpha": 0.35,
+      "animation": {
+       "type": null,
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "lantern"
+      }
+     }
+    }
+   ],
+   "regions": [
+    {
+     "_id": "OkTMWufPuu9uXq77",
+     "name": "Seat 1 · the hearth bench",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 250,
+       "y": 640,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 1,
+       "area": "hearth"
+      }
+     }
+    },
+    {
+     "_id": "8EReJ6uuecjN3PIs",
+     "name": "Seat 2 · the hearth bench",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 250,
+       "y": 520,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 2,
+       "area": "hearth"
+      }
+     }
+    },
+    {
+     "_id": "kQXkkaDcu2LSVR5Y",
+     "name": "Seat 3 · the hearth bench",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 340,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 3,
+       "area": "hearth"
+      }
+     }
+    },
+    {
+     "_id": "46Nlyd7Zi00OL6y1",
+     "name": "Seat 4 · the long table",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 500,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 4,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "KAZ11tlLSe2hkNYj",
+     "name": "Seat 5 · the long table",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 650,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 5,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "SkLV2jQCQsg3yB3w",
+     "name": "Seat 6 · the long table",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 800,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 6,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "GOSsjzjy8oQ8aQzL",
+     "name": "Seat 7 · the long table",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 500,
+       "y": 580,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 7,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "OUXTy1GluItF0Koa",
+     "name": "Seat 8 · the long table",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 650,
+       "y": 580,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 8,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "QOUtFyh0iCNeRxw5",
+     "name": "Seat 9 · the long table",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 800,
+       "y": 580,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 9,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "cg75waf7OMFOZeeU",
+     "name": "Seat 10 · the counter",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1030,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 10,
+       "area": "counter"
+      }
+     }
+    },
+    {
+     "_id": "aSaP3ESXgkHmHDNZ",
+     "name": "Seat 11 · the counter",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1030,
+       "y": 480,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 11,
+       "area": "counter"
+      }
+     }
+    },
+    {
+     "_id": "okL1S1OPO2XeOKTc",
+     "name": "Seat 12 · the counter",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1030,
+       "y": 620,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 12,
+       "area": "counter"
+      }
+     }
+    },
+    {
+     "_id": "sQ7SchGDCM3KI7SF",
+     "name": "Seat 13 · the Nook",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1200,
+       "y": 850,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 13,
+       "area": "nook"
+      }
+     }
+    },
+    {
+     "_id": "4mIdB5VQsQZxUxeZ",
+     "name": "Seat 14 · the Nook",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1320,
+       "y": 850,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 14,
+       "area": "nook"
+      }
+     }
+    },
+    {
+     "_id": "4q1uarkNI6PJSkCl",
+     "name": "Seat 15 · the Snug",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1230,
+       "y": 200,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 15,
+       "area": "snug"
+      }
+     }
+    },
+    {
+     "_id": "OKIMFdaBGILC6qBk",
+     "name": "Seat 16 · the Snug",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1340,
+       "y": 200,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 16,
+       "area": "snug"
+      }
+     }
+    },
+    {
+     "_id": "CcfbDMj7kq4DpP56",
+     "name": "Seat 17 · the gallery",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 580,
+       "y": 160,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 17,
+       "area": "gallery"
+      }
+     }
+    },
+    {
+     "_id": "oGKCjLqfECiXi7NC",
+     "name": "Seat 18 · the gallery",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 820,
+       "y": 160,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 18,
+       "area": "gallery"
+      }
+     }
+    },
+    {
+     "_id": "mecnlpC9U8Utps6U",
+     "name": "Seat 19 · the yard",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1550,
+       "y": 320,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 19,
+       "area": "yard"
+      }
+     }
+    },
+    {
+     "_id": "kgx9Lb4LAEbX1Cpb",
+     "name": "Seat 20 · the yard",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1550,
+       "y": 650,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 20,
+       "area": "yard"
+      }
+     }
+    }
+   ],
+   "tokens": [],
+   "notes": [],
+   "drawings": [],
+   "tiles": [],
+   "sounds": [],
+   "templates": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "venue": "crooked-milestone",
+     "tavern": "crooked-milestone",
+     "lang": "en",
+     "spots": [
+      {
+       "seat": 1,
+       "area": "hearth",
+       "name": "the hearth bench, 1",
+       "x": 250,
+       "y": 640,
+       "r": 50
+      },
+      {
+       "seat": 2,
+       "area": "hearth",
+       "name": "the hearth bench, 2",
+       "x": 250,
+       "y": 520,
+       "r": 50
+      },
+      {
+       "seat": 3,
+       "area": "hearth",
+       "name": "the hearth bench, 3",
+       "x": 340,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 4,
+       "area": "table",
+       "name": "the long table, 4",
+       "x": 500,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 5,
+       "area": "table",
+       "name": "the long table, 5",
+       "x": 650,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 6,
+       "area": "table",
+       "name": "the long table, 6",
+       "x": 800,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 7,
+       "area": "table",
+       "name": "the long table, 7",
+       "x": 500,
+       "y": 580,
+       "r": 50
+      },
+      {
+       "seat": 8,
+       "area": "table",
+       "name": "the long table, 8",
+       "x": 650,
+       "y": 580,
+       "r": 50
+      },
+      {
+       "seat": 9,
+       "area": "table",
+       "name": "the long table, 9",
+       "x": 800,
+       "y": 580,
+       "r": 50
+      },
+      {
+       "seat": 10,
+       "area": "counter",
+       "name": "the counter, 10",
+       "x": 1030,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 11,
+       "area": "counter",
+       "name": "the counter, 11",
+       "x": 1030,
+       "y": 480,
+       "r": 50
+      },
+      {
+       "seat": 12,
+       "area": "counter",
+       "name": "the counter, 12",
+       "x": 1030,
+       "y": 620,
+       "r": 50
+      },
+      {
+       "seat": 13,
+       "area": "nook",
+       "name": "the Nook, 13",
+       "x": 1200,
+       "y": 850,
+       "r": 50
+      },
+      {
+       "seat": 14,
+       "area": "nook",
+       "name": "the Nook, 14",
+       "x": 1320,
+       "y": 850,
+       "r": 50
+      },
+      {
+       "seat": 15,
+       "area": "snug",
+       "name": "the Snug, 15",
+       "x": 1230,
+       "y": 200,
+       "r": 50
+      },
+      {
+       "seat": 16,
+       "area": "snug",
+       "name": "the Snug, 16",
+       "x": 1340,
+       "y": 200,
+       "r": 50
+      },
+      {
+       "seat": 17,
+       "area": "gallery",
+       "name": "the gallery, 17",
+       "x": 580,
+       "y": 160,
+       "r": 50
+      },
+      {
+       "seat": 18,
+       "area": "gallery",
+       "name": "the gallery, 18",
+       "x": 820,
+       "y": 160,
+       "r": 50
+      },
+      {
+       "seat": 19,
+       "area": "yard",
+       "name": "the yard, 19",
+       "x": 1550,
+       "y": 320,
+       "r": 50
+      },
+      {
+       "seat": 20,
+       "area": "yard",
+       "name": "the yard, 20",
+       "x": 1550,
+       "y": 650,
+       "r": 50
+      }
+     ],
+     "ref": "crooked-milestone@1"
+    }
+   }
+  }
+ ],
+ "journal": [
+  {
+   "_id": "QOCWMSDfyasIQpc3",
+   "name": "The Crooked Milestone — credits",
+   "folder": "cmdl6LYC8iuBvmfw",
+   "sort": 0,
+   "ownership": {
+    "default": 2
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "credits",
+     "tavern": "crooked-milestone"
+    }
+   },
+   "pages": [
+    {
+     "_id": "8gLgzKKbWYbuLKKg",
+     "name": "The Crooked Milestone — credits",
+     "type": "text",
+     "text": {
+      "content": "<p>The Crooked Milestone, by Marco Montanari. Licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); github.com/sirmmo/openizakaya.</p><p>Works with any system; optional hints for 5e-compatible games via the SRD 5.2.1.</p><p>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.</p><p>The tavern runs on OpenIzakaya’s GM runner (github.com/sirmmo/openizakaya), GPL-3.0-or-later.</p><p>No bought art: the floor plan is drawn from the module’s own stand-in plan.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "yoLyzJ10UULZuHpn",
+   "name": "The Crooked Milestone — for the players",
+   "folder": "cmdl6LYC8iuBvmfw",
+   "sort": 100,
+   "ownership": {
+    "default": 2
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "players",
+     "tavern": "crooked-milestone"
+    }
+   },
+   "pages": [
+    {
+     "_id": "OelFdl6WyOuKvRY9",
+     "name": "The board",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Small beer</strong> — thin and weak, for thirst: 2 cp</li><li><strong>Ale</strong> — brown, brewed in the yard: 4 cp <em>(warmed, from the cask, from the cellar)</em></li><li><strong>Cider</strong> — from the orchards on the Mill Road: 4 cp <em>(warmed, from the cask, from the cellar)</em></li><li><strong>Mead</strong> — heather honey, a small cup: 1 sp <em>(warmed, from the cask, from the cellar)</em></li><li><strong>Apple must</strong> — pressed apples, no alcohol: 3 cp <em>(warmed, from the cask, from the cellar)</em></li><li><strong>Hearth tea</strong> — black and smoky, no alcohol: 2 cp</li><li><strong>Mint and nettle infusion</strong> — green, a little bitter, no alcohol: 2 cp</li><li><strong>Stew of the day</strong> — whatever the market sent, in the big pot: 8 cp</li><li><strong>Bread and cheese</strong> — always in the house: 5 cp</li><li><strong>Mutton and barley pie</strong> — a hand-sized pie, hot from the oven: 1 sp 2 cp</li><li><strong>Milestone loaf</strong> — the house dish: a round loaf baked around onions and cheese: 1 sp 5 cp</li><li><strong>Honey oatcakes</strong> — the last thing out of the oven: 4 cp</li></ul>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "uimXQiJdoOoVuPCd",
+     "name": "Where to sit",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>the hearth bench</strong> (seats 1, 2, 3): warm, by the milestone; seat 3 is at the long table’s end</li><li><strong>the long table</strong> (seats 4, 5, 6, 7, 8, 9): six places, three facing three; the gallery looks down on it</li><li><strong>the counter</strong> (seats 10, 11, 12): three stools; the end stool (12) backs onto the Nook’s thin wall</li><li><strong>the Nook</strong> (seats 13, 14): a booth for two, quiet; heard only from inside, or from the counter’s end stool</li><li><strong>the Snug</strong> (seats 15, 16): a booth by the yard door, quiet and draughty</li><li><strong>the gallery</strong> (seats 17, 18): a balcony over the long table: you hear the table below without being part of it</li><li><strong>the yard</strong> (seats 19, 20): outside, by the stable door: the mounting block and the trough; where pipes are smoked</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "QgP1qHopU8YnxSID",
+   "name": "The Crooked Milestone — the GM’s overview",
+   "folder": "sOMnOzelSoaVHo0I",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-overview",
+     "tavern": "crooked-milestone"
+    }
+   },
+   "pages": [
+    {
+     "_id": "wwcWs2XPS0ey0cAI",
+     "name": "How to run it",
+     "type": "text",
+     "text": {
+      "content": "<p>The Crooked Milestone: an inn built around an old milestone at a crossroads, in a market town of any fantasy world. Twenty seats in seven places (the hearth bench, the long table, the counter, two booths, the gallery, the yard); ale, cider and mead from the cask or the cellar, and apple must, teas and infusions beside them; five regulars whose stories meet in one thing nobody in town says aloud. Four evenings. Written to be run at a tabletop by a game master (or an AI) with the GM runner (hosts/gm/, docs/GM.md), each player character a listener; it also plays in the web host, with the keeper as the player. data/gm.json is the game master&#39;s layer: what is true, the hooks, the levers, the optional rules hints.</p><p>Open the Tavern window (the mug in the token controls, or /tavern in the chat). Pick this tavern, the language, a seed and the player characters who come, then open the first evening.</p><p>Put the venue scene up, and let the players move their tokens onto the seats: where a character sits decides whom they can overhear. Your moves apply at once; a player’s is a request you accept.</p><p>Follow the next beat (it says what to do and why), advance time, play the regulars’ stories when they suit the table, and accept or refuse the players’ requests.</p><p>What the table hears goes to the chat. What one character overhears is whispered to their player and kept in their notebook journal. What only you should know goes to the tavern’s GM journal, never to the chat.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "c65ZhgzyUQ1e3nec",
+     "name": "The undercurrent",
+     "type": "text",
+     "text": {
+      "content": "<p>Thirty years ago the Ninefold Bridge carried the Low Road down the river to the coast in two days. Aldous Varrow paid men to undermine its ninth pier; the spring flood did the rest. He built the toll bridge, won a charter that holds “while no other road crosses the river within a day’s ride”, and had the milestone’s fourth face chiselled off. His widow Edda is dying and wants to confess; his grandson Corin keeps the toll, the reeve dines with him, and the road wardens turn people back “for the beast”, a story the toll-house spread. Four weeks ago Teodor Ilun, a surveyor sent by the coast towns, found the ford by the ninth arch passable; Varrow riders hurt him on the road, and he lies with a broken leg among reed-cutters by the drowned bridge, who dare not move him past the patrols. If the party proves the Low Road passable before the charter is renewed, or brings Edda’s confession or the old ledger to daylight, the toll falls. How far that goes is the GM’s: a quiet town matter, or a road adventure.</p><ul><li>Corin Varrow, the toll-master, thirty: charming in public, frightened in private; he did not undermine anything, but he will do a great deal to keep what his grandfather won.</li><li>Edda Varrow, the widow, eighty-two, coughing at the toll-house; she knew, and has said nothing for thirty years.</li><li>Reeve Haskett, the town’s official: lazy rather than wicked, and fed every week at the toll-house.</li><li>Teodor Ilun, the surveyor, thirty-one, Sefa’s brother: alive, leg broken, sheltered by reed-cutters at the ninth arch.</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "Wk9byTCtCWeQJM6o",
+     "name": "The regulars",
+     "type": "text",
+     "text": {
+      "content": "<h3>Ama Sorrel</h3><p>herbalist, fifty-five, smells of camphor</p><p><em>Looks, to strangers:</em> a broad grey-braided woman with two baskets, smelling of camphor</p><p><strong>Secret:</strong> She has guessed what the widow wants to confess, and is afraid of what Corin will do.</p><p><strong>Wants:</strong> Greyroot for her patron, and a witness at her bedside.</p><h3>Brannoc Hale</h3><p>collects debts for the toll-house, forty-six, apologises to doors</p><p><em>Looks, to strangers:</em> a very big man in a grey coat who apologises to the door frame</p><p><strong>Secret:</strong> He has the old ledger page in his coat and could open the strongbox with a borrowed key.</p><p><strong>Wants:</strong> To stop collecting without anyone being hurt for it.</p><h3>Oduya Fenn</h3><p>retired caravan guard, sixty-one, counts everything</p><p><em>Looks, to strangers:</em> a tall woman in a salt-white scarf, sixty or so, who counts her steps</p><p><strong>Secret:</strong> She saw the sabotage at nineteen and has told herself for thirty years that she misremembered.</p><p><strong>Wants:</strong> To see the ninth pier in daylight, and be sure.</p><h3>Pell Quillan</h3><p>scribe, thirty-four, ink to the knuckles</p><p><em>Looks, to strangers:</em> a thin man with ink to the knuckles, hugging a leather map tube</p><p><strong>Secret:</strong> He is being paid to falsify the copy, and is too honest to do it well.</p><p><strong>Wants:</strong> A true map on a wall, and nobody hurt for it.</p><h3>Sefa Ilun</h3><p>glassmaker from the coast towns, twenty-eight, waiting for someone</p><p><em>Looks, to strangers:</em> a young woman in a coast-cut coat who orders two cups</p><p><strong>Secret:</strong> Her brother’s letter warned her off the toll-house; she has told no one in town who she is.</p><p><strong>Wants:</strong> Her brother, alive.</p>",
+      "format": 1
+     },
+     "sort": 300,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "Myrvnr3LmwcsNXMG",
+     "name": "Rumours",
+     "type": "text",
+     "text": {
+      "content": "<ul><li>After Charter Night the toll goes up by a third on every wagon: it’s in the new schedule. — <strong>true</strong>: Corin needs the money: the toll bridge itself needs repairs he cannot pay for.</li><li>From the hill road you can see the old Ninefold Bridge: most of its arches still stand in the river. — <strong>true</strong>: Seven of nine arches stand; the ninth is the broken one, by the ford.</li><li>At the old ford station on the Low Road, the surveyor drank smoked tea, went down the river, and never came back up. — <strong>true</strong>: The station-keeper is honest and frightened; she saw the Varrow riders follow him down.</li><li>There is talk of a beast in the drowned bridge that took a pedlar last spring. — <strong>false</strong>: There is no beast. The toll-house started the story; the pedlar moved to the coast.</li><li>The road wardens turn travellers back at the Low Road gate, “for the beast”, on orders sealed at the toll-house. — <strong>half true</strong>: The orders are real; the beast is not. The sergeant suspects as much.</li><li>The reeve dines at the toll-house every week. — <strong>true</strong>: Every week, and he never pays.</li><li>A pilgrim saw lanterns moving at night on the river, down where the old bridge is. — <strong>true</strong>: The reed-cutters’ lanterns, and on some nights Varrow riders watching the ford.</li><li>They say at the well that the toll-house widow is cursed, and screams about the river at night. — <strong>false</strong>: No curse: a sick old woman with a guilty memory.</li><li>The ferrymen’s song: “Count nine for the drowned, and one for the stone, and one for the hand that was paid”; its last verse came after the bridge fell. — <strong>half true</strong>: The ferrymen guessed right about the hand that was paid; nobody drowned.</li><li>The toll-house owns the ground the inn stands on; after Charter Night the rent doubles. — <strong>true</strong>: If the charter falls, the toll-house’s claim to the inn’s ground is open to question too.</li><li>Joss says a hundred years of rain wore the milestone’s fourth face smooth. — <strong>false</strong>: Chiselled, thirty years ago, on Aldous Varrow’s orders.</li><li>Kit hums an old ferry song: “…nine for the drowned, and one for the stone, and one for the hand that was paid…” — <strong>half true</strong>: A fragment of the ferrymen’s song; see r_song.</li><li>Aunt Bet’s old tally of the roads counts five: the fifth is “Low Road, seven leagues, to the coast”. — <strong>true</strong>: Seven leagues: within a day’s ride, which is what the charter says.</li><li>Ama nurses an old woman at the toll-house who coughs all night; her grandson pays well and listens badly. — <strong>true</strong>: The patron is Edda Varrow.</li><li>Greyroot would ease Ama’s patron; it grows only on old wet stone, where water runs over it all year. — <strong>true</strong>: Greyroot eases her cough; it does not cure her. It grows thick on the drowned arches.</li><li>Widow Varrow wants a witness before Charter Night: someone who can write down what she says, and isn’t family. — <strong>true</strong>: Edda wants to confess before her grandson renews the charter in her husband’s name.</li><li>In her fever the widow keeps saying: “the ninth pier, Aldous, the ninth.” Aldous was her husband, who built the toll. — <strong>true</strong>: She is reliving the night she learned what Aldous had paid for.</li><li>Brannoc Hale collects debts for the Varrow toll-house, and doesn’t drink on the house’s time. — <strong>true</strong>: He has collected for eleven years and hates it.</li><li>Brannoc pays some carters’ debts to the toll-house out of his own purse, and the house mustn’t know. — <strong>true</strong>: If Corin learns it, Brannoc is dismissed and the Tallows lose their cart.</li><li>Brannoc found an old toll-house page: “Spring of the flood. To the pier men, for the ninth: paid in full.” — <strong>true</strong>: The page is the payment to the men who undermined the ninth pier.</li><li>The rest of that year’s toll-house ledger is in a strongbox under the counting-room floor; Corin Varrow has the key. — <strong>true</strong>: The ledger names the men, the sum and the date. Corin has never read it.</li><li>Oduya drove the last wagons over the Ninefold Bridge on the Low Road, the spring it fell. — <strong>true</strong>: She did drive the last wagons over; it was the morning before the ninth arch went.</li><li>The night before the bridge fell, Oduya saw men with picks and a shuttered lantern at its ninth pier. — <strong>true</strong>: Varrow’s hired men, undermining the pier. One of them still lives, as a ferryman’s widower on the coast.</li><li>Pell is copying the roads survey for the reeve’s office, from the surveyor’s own sheets. — <strong>true</strong>: Teodor sent his sheets ahead by the relay before going down the river road.</li><li>The reeve’s clerk wants one road left off Pell’s copy of the survey: “the sheet is too crowded”. — <strong>true</strong>: The clerk is paid by Corin Varrow; the reeve knows and prefers not to.</li><li>Pell’s survey sheet, four weeks old, marks the old Low Road along the river as passable, with a ford. — <strong>true</strong>: The Low Road is passable on foot and by light cart at summer’s end, by the ford at the ninth arch.</li><li>In the survey’s margin: “Ford by the ninth arch, knee-deep at summer’s end. Tell no one at the toll-house.” — <strong>true</strong>: Teodor guessed the toll-house would not want the ford found; he was right.</li><li>Every evening Sefa orders two cups of hearth tea in the Nook and leaves one for someone who doesn’t come. — <strong>true</strong>: The second cup is for Teodor.</li><li>Sefa’s brother Teodor Ilun drew the survey Pell is copying; he went down the river road to finish it and hasn’t come back. — <strong>true</strong>: Teodor is alive: see the undercurrent.</li><li>Teodor’s letter: something on the river road will make the coast towns rich and one family very poor; avoid the toll-house. — <strong>true</strong>: The “one family” is the Varrows.</li><li>Teodor’s last page: “reed-cutters by the ninth arch, good people, smoked tea.” — <strong>true</strong>: He is there, in the reed-cutters’ hut, with a broken leg.</li></ul>",
+      "format": 1
+     },
+     "sort": 400,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "22TYit2bYKe7CIDZ",
+     "name": "Hooks",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Down the Low Road</strong> (Oduya): Oduya will guide anyone who comes down the Low Road to the ninth arch, two days, from first light. <em>A road adventure: the ford, Varrow riders, the reed-cutters, Teodor. Walking it proves the road passable.</em></li><li><strong>A true copy</strong> (Pell): Pell has a true copy of the survey, with the ford, and wants it carried somewhere it will be believed. <em>The coast towns’ guild, or the square at midnight when the charter is read. Corin will want the copy back.</em></li><li><strong>Greyroot and a witness</strong> (Ama): Ama asks for greyroot from the drowned arches, and someone to witness and write down what Widow Varrow says. <em>Through the toll-house kitchen with Ama’s key; Edda confesses if the party is gentle and honest with her.</em></li><li><strong>The strongbox</strong> (Brannoc): The rest of the old ledger lies in the toll-house strongbox, under the counting-room floor. <em>A heist or a negotiation: Brannoc can get the party into the counting room; Corin has the key on a chain.</em></li><li><strong>Not in here</strong> (Brannoc): Two toll-house men mean to take Brannoc into the yard on Charter Night. <em>The fight that may happen. It can be talked down, faced down by the wardens, or fought in the yard (never inside: Wenna will not have it).</em></li><li><strong>Find Teodor</strong> (Sefa): Sefa is going down the Low Road at dawn to find her brother, and will pay in coast silver for company. <em>He is alive at the reed-cutters’ hut by the ninth arch; Varrow riders watch the ford on some nights.</em></li><li><strong>Whose ground?</strong> (Wenna): Wenna would like to know whose ground the inn stands on before she signs anything. <em>If the charter falls, so does the lease. Aunt Bet’s deed in the attic says the stone’s ground was never sold.</em></li></ul>",
+      "format": 1
+     },
+     "sort": 500,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "I0eMDJBFc8Oss1LE",
+     "name": "Levers",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>A room for the night</strong>: The back room over the kitchen, warm, two beds: 5 sp a night; the common loft, 1 sp.</li><li><strong>Stabling</strong>: A dry stall and oats: 1 sp a night a horse. Kit will brush it for a copper.</li><li><strong>Carry a letter</strong>: Wenna needs a letter carried to the coast towns’ guild, quietly: 3 sp and a meal.</li><li><strong>The cellar door</strong>: Joss says something gnaws at the cellar’s old drain, and offers supper for a look.</li><li><strong>The tinker knows every inn</strong>: For a cider, the tinker names an inn on any road and who keeps it.</li><li><strong>A sergeant with doubts</strong>: The road warden doesn’t believe in the beast; treated straight, she looks the other way at the Low Road gate once.</li><li><strong>Aunt Bet’s tally</strong>: Wenna lends the old tally of the roads: proof in wood that the Low Road was counted, seven leagues.</li><li><strong>Take it to the yard</strong>: Trouble inside goes out to the yard: Wenna will bar the door behind it and send Kit for the wardens.</li></ul>",
+      "format": 1
+     },
+     "sort": 600,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "usvOBHwNEeOOJEO5",
+     "name": "Putting it in your world",
+     "type": "text",
+     "text": {
+      "content": "<p>Any river with a crossroads town on it will do: rename the town (Wendle Cross), the river (the Wendle) and the coast towns to fit. In an OpenFantasyMap world, put the inn on a road junction in a market town beside a river, pick a ruined bridge downstream (or draw one), and let the Low Road follow the river to the next coastal settlement; the distances on the milestone are the map’s.</p>",
+      "format": 1
+     },
+     "sort": 700,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "meqK1zoDqUnvieZf",
+     "name": "Optional rules hints (SRD 5.2.1)",
+     "type": "text",
+     "text": {
+      "content": "<p>Optional hints for a fifth-edition table. Every check is a suggestion; the story works without rolling anything.</p><ul><li>DC 12 Wisdom (Insight): She is not misremembering anything; she is afraid of that road, not of its distance.</li><li>DC 13 Intelligence (Investigation): The smooth face shows a chisel’s straight strokes under the soot: cut, not worn.</li><li>DC 12 Wisdom (Insight): The sergeant doesn’t believe in the beast, and is ashamed of the orders.</li><li>DC 14 Intelligence (History): The year on the page is the spring the bridge fell; the hand matches Aldous Varrow’s on the toll charter.</li><li>DC 10 Wisdom (Insight): She is waiting for family, and is afraid for him, not for herself.</li><li>DC 12 Wisdom (Medicine): A wasting cough: greyroot would ease it, not cure it. The patient has weeks.</li><li>DC 12 Intelligence (Investigation): Faint pencil on Pell’s copy, in another hand: the river road ruled through, “omit”.</li><li>DC 13 Wisdom (Perception): Mud on the courier’s boots: the grey clay of the river bank, fresh. She came by the Low Road gate, not the toll.</li><li>DC 13 Charisma (Persuasion): Talked to plainly, one of the grey men lets go of the chair: he owes Brannoc a slate.</li><li>DC 15 Charisma (Intimidation): Faced down in front of the room, both men step back to the door, and wait for the yard.</li></ul><p>If the bailiffs come to blows in the yard, use the SRD’s Tough for each grey man (or Guard for the road wardens, if they step in). Nobody draws steel unless a player does.</p><p>Lodging and food are in the module’s coins (cp, sp, gp). A night of good talk at the inn may be worth Heroic Inspiration for a player who listened well; never for drinking.</p><p>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.</p>",
+      "format": 1
+     },
+     "sort": 800,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "U6x0MLqBuyL1jn5q",
+   "name": "Evening 1 — The eve of the market (GM)",
+   "folder": "sOMnOzelSoaVHo0I",
+   "sort": 100,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 1
+    }
+   },
+   "pages": [
+    {
+     "_id": "S8cXIpl5ukfau7uB",
+     "name": "Tonight",
+     "type": "text",
+     "text": {
+      "content": "<p>Every regular comes for the first time. Seed the names; let the players pick their seats. The factor’s talk with Brannoc gives the arches and the toll.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "AyK8c2iKOa6K9wmh",
+     "name": "Who may bring a story",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-1 “Old wet stone”</li><li><strong>Brannoc Hale</strong>: brannoc-1 “Someone’s slate”</li><li><strong>Oduya Fenn</strong>: oduya-1 “The smooth face”</li><li><strong>Pell Quillan</strong>: pell-1 “A crowded sheet”</li><li><strong>Sefa Ilun</strong>: sefa-1 “Two cups”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "MEVs4WP9CUTDT1a3",
+   "name": "Evening 2 — The storm (GM)",
+   "folder": "sOMnOzelSoaVHo0I",
+   "sort": 200,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 2
+    }
+   },
+   "pages": [
+    {
+     "_id": "K6Rwb9Xcu21Ss6en",
+     "name": "Tonight",
+     "type": "text",
+     "text": {
+      "content": "<p>Three conversations at once (Oduya and Pell; Pell and Sefa; Ama and Brannoc), the wardens and the courier. Nobody hears everything: let the players split up.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "yv79uwFxCm1eLcUV",
+     "name": "Who may bring a story",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-1 “Old wet stone”, ama-2 “A witness”</li><li><strong>Brannoc Hale</strong>: brannoc-1 “Someone’s slate”, brannoc-2 “Behind the binding”</li><li><strong>Oduya Fenn</strong>: oduya-1 “The smooth face”, oduya-2 “A line on a map”</li><li><strong>Pell Quillan</strong>: pell-1 “A crowded sheet”, pell-2 “A hook on every r”</li><li><strong>Sefa Ilun</strong>: sefa-1 “Two cups”, sefa-2 “The letter”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "QsHiZeEM0Apb19OE",
+   "name": "Evening 3 — The Lantern Fair (GM)",
+   "folder": "sOMnOzelSoaVHo0I",
+   "sort": 300,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 3
+    }
+   },
+   "pages": [
+    {
+     "_id": "QunUgOf7Io6ifJdA",
+     "name": "Tonight",
+     "type": "text",
+     "text": {
+      "content": "<p>The joins pay off: questions for Oduya, Pell, Ama and Brannoc, a cup for Sefa. A beat not asked tonight is missed.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "ciUCkFTwSA3xUMJ2",
+     "name": "Who may bring a story",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-2 “A witness”, ama-3 “The ninth, Aldous”</li><li><strong>Brannoc Hale</strong>: brannoc-2 “Behind the binding”, brannoc-3 “The hand that was paid”</li><li><strong>Oduya Fenn</strong>: oduya-2 “A line on a map”, oduya-3 “The second watch”</li><li><strong>Pell Quillan</strong>: pell-2 “A hook on every r”, pell-3 “The margin”</li><li><strong>Sefa Ilun</strong>: sefa-2 “The letter”, sefa-3 “Smoked tea”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "Oml11J8uYYOsl4ta",
+     "name": "Hooks that may come up",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>The strongbox</strong> (Brannoc): The rest of the old ledger lies in the toll-house strongbox, under the counting-room floor. <em>A heist or a negotiation: Brannoc can get the party into the counting room; Corin has the key on a chain.</em></li></ul>",
+      "format": 1
+     },
+     "sort": 300,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "Gw20TRc6840JOrTv",
+   "name": "Evening 4 — Charter Night (GM)",
+   "folder": "sOMnOzelSoaVHo0I",
+   "sort": 400,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 4
+    }
+   },
+   "pages": [
+    {
+     "_id": "6un0zZGBCUNeihjN",
+     "name": "Tonight",
+     "type": "text",
+     "text": {
+      "content": "<p>Every regular offers a hook; Brannoc brings the lease and two toll-house men (the fight may happen); Wenna must decide about the lease. End on the party’s choice of road.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "ecRI5vQgS063Itf0",
+     "name": "Who may bring a story",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-4 “The kitchen key”</li><li><strong>Brannoc Hale</strong>: brannoc-4 “Not in here”</li><li><strong>Oduya Fenn</strong>: oduya-4 “First light”</li><li><strong>Pell Quillan</strong>: pell-4 “A true copy”</li><li><strong>Sefa Ilun</strong>: sefa-4 “This end”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "OmhtLxcUeccDaBbv",
+     "name": "Hooks that may come up",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Down the Low Road</strong> (Oduya): Oduya will guide anyone who comes down the Low Road to the ninth arch, two days, from first light. <em>A road adventure: the ford, Varrow riders, the reed-cutters, Teodor. Walking it proves the road passable.</em></li><li><strong>A true copy</strong> (Pell): Pell has a true copy of the survey, with the ford, and wants it carried somewhere it will be believed. <em>The coast towns’ guild, or the square at midnight when the charter is read. Corin will want the copy back.</em></li><li><strong>Greyroot and a witness</strong> (Ama): Ama asks for greyroot from the drowned arches, and someone to witness and write down what Widow Varrow says. <em>Through the toll-house kitchen with Ama’s key; Edda confesses if the party is gentle and honest with her.</em></li><li><strong>Not in here</strong> (Brannoc): Two toll-house men mean to take Brannoc into the yard on Charter Night. <em>The fight that may happen. It can be talked down, faced down by the wardens, or fought in the yard (never inside: Wenna will not have it).</em></li><li><strong>Find Teodor</strong> (Sefa): Sefa is going down the Low Road at dawn to find her brother, and will pay in coast silver for company. <em>He is alive at the reed-cutters’ hut by the ninth arch; Varrow riders watch the ford on some nights.</em></li></ul>",
+      "format": 1
+     },
+     "sort": 300,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  }
+ ],
+ "folders": [
+  {
+   "_id": "cmdl6LYC8iuBvmfw",
+   "name": "The Crooked Milestone",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#8a4b1f",
+   "flags": {}
+  },
+  {
+   "_id": "sOMnOzelSoaVHo0I",
+   "name": "The Crooked Milestone — for the GM",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "m",
+   "sort": 100,
+   "color": "#6b2c5a",
+   "flags": {}
+  },
+  {
+   "_id": "WY79tmfw0OmQ4Waq",
+   "name": "The Crooked Milestone",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#8a4b1f",
+   "flags": {}
+  }
+ ],
+ "flags": {
+  "openizakaya": {
+   "tavern": "crooked-milestone",
+   "lang": "en",
+   "cast": [
+    {
+     "who": "wenna",
+     "kind": "host",
+     "name": "Wenna Tarrow",
+     "short": "Wenna",
+     "role": "who keeps the Crooked Milestone",
+     "looks": "",
+     "_id": "EkDnznls4S22uwKn"
+    },
+    {
+     "who": "ama",
+     "kind": "regular",
+     "name": "Ama Sorrel",
+     "short": "Ama",
+     "role": "herbalist, fifty-five, smells of camphor",
+     "looks": "a broad grey-braided woman with two baskets, smelling of camphor",
+     "_id": "iGSGLJfbUyvxFAcR"
+    },
+    {
+     "who": "brannoc",
+     "kind": "regular",
+     "name": "Brannoc Hale",
+     "short": "Brannoc",
+     "role": "collects debts for the toll-house, forty-six, apologises to doors",
+     "looks": "a very big man in a grey coat who apologises to the door frame",
+     "_id": "ccDdxH5ogeuaLAoz"
+    },
+    {
+     "who": "oduya",
+     "kind": "regular",
+     "name": "Oduya Fenn",
+     "short": "Oduya",
+     "role": "retired caravan guard, sixty-one, counts everything",
+     "looks": "a tall woman in a salt-white scarf, sixty or so, who counts her steps",
+     "_id": "oIfiIWdAmOaim4zQ"
+    },
+    {
+     "who": "pell",
+     "kind": "regular",
+     "name": "Pell Quillan",
+     "short": "Pell",
+     "role": "scribe, thirty-four, ink to the knuckles",
+     "looks": "a thin man with ink to the knuckles, hugging a leather map tube",
+     "_id": "w2r6oqvrisCisQpt"
+    },
+    {
+     "who": "sefa",
+     "kind": "regular",
+     "name": "Sefa Ilun",
+     "short": "Sefa",
+     "role": "glassmaker from the coast towns, twenty-eight, waiting for someone",
+     "looks": "a young woman in a coast-cut coat who orders two cups",
+     "_id": "soI2hkNoQiQqFDwp"
+    }
+   ],
+   "castFolder": "The Crooked Milestone"
+  }
+ }
+}

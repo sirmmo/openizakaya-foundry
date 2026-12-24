@@ -1,0 +1,94 @@
+/* OpenIzakaya: Tavern Evenings — the Tavern window, the player's window, the chat cards.
+   Colours are tokens; Foundry v13's dark theme (.theme-dark on the body or on a themed
+   element) swaps them. Class names start with "oiz-". */
+
+.oiz, .oiz-card {
+  --oiz-ink: #2b2118;
+  --oiz-muted: #6b5a48;
+  --oiz-paper: #f6efe3;
+  --oiz-panel: #fffaf2;
+  --oiz-line: #d6c4a6;
+  --oiz-accent: #8a4b1f;
+  --oiz-accent-ink: #fffaf2;
+  --oiz-gm: #6b2c5a;
+  --oiz-gm-soft: #f3e6ef;
+  --oiz-urgent: #b4561c;
+  --oiz-private: #2f5d62;
+  --oiz-private-soft: #e4f0ef;
+}
+.theme-dark .oiz, .theme-dark .oiz-card, .oiz.theme-dark {
+  --oiz-ink: #efe6d8;
+  --oiz-muted: #b8a892;
+  --oiz-paper: #221c17;
+  --oiz-panel: #2c241d;
+  --oiz-line: #4d3f31;
+  --oiz-accent: #d08a4a;
+  --oiz-accent-ink: #1d150f;
+  --oiz-gm: #d39ac4;
+  --oiz-gm-soft: #3a2433;
+  --oiz-urgent: #e08a4c;
+  --oiz-private: #8cc7c9;
+  --oiz-private-soft: #1f3335;
+}
+
+/* ------------------------------------------------ windows */
+.oiz-app .window-content { padding: 0; }
+.oiz {
+  color: var(--oiz-ink);
+  background: var(--oiz-paper);
+  padding: 0.6rem 0.8rem 1rem;
+  height: 100%;
+  overflow-y: auto;
+  font-size: var(--font-size-14, 14px);
+  line-height: 1.4;
+}
+.oiz h2, .oiz h3 { color: var(--oiz-ink); border: none; margin: 0.2rem 0 0.4rem; font-family: var(--font-h2, inherit); }
+.oiz h2 { font-size: 1.35em; }
+.oiz h3 { font-size: 1.08em; display: flex; gap: 0.4em; align-items: baseline; }
+.oiz h3 small { color: var(--oiz-muted); font-weight: normal; }
+.oiz p { margin: 0.2rem 0; }
+.oiz small { color: var(--oiz-muted); }
+.oiz code { background: var(--oiz-panel); border: 1px solid var(--oiz-line); border-radius: 3px; padding: 0 0.25em; color: var(--oiz-ink); }
+.oiz-hint { color: var(--oiz-muted); font-size: 0.92em; }
+.oiz-note { background: var(--oiz-gm-soft); color: var(--oiz-ink); border-left: 3px solid var(--oiz-gm); padding: 0.4rem 0.6rem; border-radius: 3px; }
+.oiz-top { border-bottom: 2px solid var(--oiz-accent); margin-bottom: 0.5rem; padding-bottom: 0.3rem; }
+.oiz-section { background: var(--oiz-panel); border: 1px solid var(--oiz-line); border-radius: 6px; padding: 0.5rem 0.65rem; margin: 0.5rem 0; }
+.oiz-urgent { border-color: var(--oiz-urgent); box-shadow: inset 3px 0 0 var(--oiz-urgent); }
+.oiz-next { border-color: var(--oiz-accent); box-shadow: inset 3px 0 0 var(--oiz-accent); }
+.oiz-truths { border-color: var(--oiz-gm); box-shadow: inset 3px 0 0 var(--oiz-gm); }
+.oiz-truths h3 { color: var(--oiz-gm); }
+.oiz-do { font-size: 1.05em; }
+.oiz-why { color: var(--oiz-ink); }
+.oiz-row { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.oiz-item { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.3rem 0; border-top: 1px dashed var(--oiz-line); }
+.oiz-item:first-of-type { border-top: none; }
+.oiz-item.oiz-col { flex-direction: column; align-items: stretch; }
+.oiz-item > span:first-child { flex: 1; }
+.oiz-line { padding: 0.15rem 0; }
+.oiz-form { display: flex; flex-direction: column; gap: 0.4rem; }
+.oiz-form label { display: flex; flex-direction: column; gap: 0.15rem; font-weight: bold; }
+.oiz-form label.oiz-check, label.oiz-check { flex-direction: row; align-items: center; gap: 0.4rem; font-weight: normal; }
+.oiz-form fieldset { border: 1px solid var(--oiz-line); border-radius: 4px; padding: 0.3rem 0.5rem; }
+.oiz select, .oiz input[type="text"] { color: var(--oiz-ink); background: var(--oiz-paper); border: 1px solid var(--oiz-line); }
+.oiz button { width: auto; flex: 0 0 auto; white-space: nowrap; }
+.oiz button.oiz-main { background: var(--oiz-accent); color: var(--oiz-accent-ink); border-color: var(--oiz-accent); font-weight: bold; }
+.oiz button.oiz-option { display: block; width: 100%; text-align: left; white-space: normal; margin: 0.2rem 0; }
+.oiz details { margin: 0.25rem 0; }
+.oiz summary { cursor: pointer; font-weight: bold; }
+.oiz-table { width: 100%; border-collapse: collapse; }
+.oiz-table th, .oiz-table td { text-align: left; padding: 0.2rem 0.3rem; border-bottom: 1px solid var(--oiz-line); color: var(--oiz-ink); background: transparent; }
+.oiz-truth-true { color: #3d7a3a; }
+.oiz-truth-half { color: var(--oiz-urgent); }
+.oiz-truth-false { color: #a33a3a; }
+.oiz-tabs button[aria-pressed="true"] { background: var(--oiz-accent); color: var(--oiz-accent-ink); }
+.oiz-fit { background: var(--oiz-private-soft); border-radius: 4px; padding: 0.3rem 0.4rem; }
+
+/* ------------------------------------------------ chat cards */
+.oiz-card { color: var(--oiz-ink); background: var(--oiz-panel); border: 1px solid var(--oiz-line); border-radius: 6px; padding: 0.35rem 0.55rem; }
+.oiz-card p { margin: 0.25rem 0; }
+.oiz-card-title { display: flex; align-items: baseline; gap: 0.35em; font-weight: bold; color: var(--oiz-accent); border-bottom: 1px solid var(--oiz-line); margin-bottom: 0.25rem; padding-bottom: 0.15rem; }
+.oiz-card-title small { color: var(--oiz-muted); font-weight: normal; }
+.oiz-card-private { border-color: var(--oiz-private); background: var(--oiz-private-soft); }
+.oiz-card-private .oiz-card-title { color: var(--oiz-private); }
+.oiz-card-roll .oiz-roll { width: 100%; }
+.oiz-card-notice { font-size: 0.92em; }

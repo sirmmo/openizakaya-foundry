@@ -1,0 +1,1810 @@
+{
+ "_id": "cCSdUADoqSgWVXas",
+ "_key": "!adventures!cCSdUADoqSgWVXas",
+ "name": "Il Miliario Storto",
+ "img": "modules/openizakaya/assets/milestone/venue-it.svg",
+ "caption": "Una serata in taverna con una storia sotto, per qualunque sistema.",
+ "description": "<p>Una serata in taverna con una storia sotto, per qualunque sistema.</p><p>Il Miliario Storto (The Crooked Milestone), di Marco Montanari. Licenza CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); github.com/sirmmo/openizakaya.</p><p>Funziona con qualunque sistema; suggerimenti facoltativi per giochi compatibili con la 5e tramite l’SRD 5.2.1.</p><p>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.</p>",
+ "sort": 0,
+ "actors": [],
+ "combats": [],
+ "items": [],
+ "tables": [],
+ "macros": [],
+ "cards": [],
+ "playlists": [],
+ "scenes": [
+  {
+   "_id": "WYFhqDWwEyR4pmHq",
+   "name": "Il Miliario Storto",
+   "navName": "Il Miliario Storto",
+   "folder": "0SirZKHtYmcHpc0x",
+   "sort": 0,
+   "active": false,
+   "navigation": true,
+   "navOrder": 0,
+   "background": {
+    "src": "modules/openizakaya/assets/milestone/venue-it.svg"
+   },
+   "foreground": null,
+   "thumb": null,
+   "width": 1800,
+   "height": 1200,
+   "padding": 0,
+   "backgroundColor": "#1b1410",
+   "initial": {
+    "x": 900,
+    "y": 600,
+    "scale": 0.75
+   },
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft",
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.15
+   },
+   "tokenVision": true,
+   "fog": {
+    "exploration": false
+   },
+   "environment": {
+    "darknessLevel": 0.25,
+    "globalLight": {
+     "enabled": true
+    }
+   },
+   "journal": "AcQbnmJbieoZdEPA",
+   "journalEntryPage": null,
+   "walls": [
+    {
+     "_id": "Inu4umZfwcesIiVY",
+     "c": [
+      600,
+      1000,
+      700,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "door"
+      }
+     }
+    },
+    {
+     "_id": "gI9MRSS5cA73bBrP",
+     "c": [
+      1400,
+      150,
+      1400,
+      250
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 1,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "door"
+      }
+     }
+    },
+    {
+     "_id": "YqWnvorZgiQUtua6",
+     "c": [
+      100,
+      100,
+      1400,
+      100
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "kmojO1DZYIZnYLBW",
+     "c": [
+      100,
+      100,
+      100,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "syhMuiqtYwEm87JT",
+     "c": [
+      100,
+      1000,
+      600,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "s6po9eRMEaM4NXk3",
+     "c": [
+      700,
+      1000,
+      1400,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "Ii8RF16Raem62fGw",
+     "c": [
+      1400,
+      100,
+      1400,
+      150
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "Cw47uJ0H0iGTMd2u",
+     "c": [
+      1400,
+      250,
+      1400,
+      500
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "aeAjxutpqghPIrvf",
+     "c": [
+      1400,
+      600,
+      1400,
+      1000
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "2UHnSGcxQjMbnOo2",
+     "c": [
+      1400,
+      500,
+      1400,
+      600
+     ],
+     "move": 20,
+     "sight": 0,
+     "light": 0,
+     "sound": 10,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "window"
+      }
+     }
+    },
+    {
+     "_id": "qGobobv2uamnjYVl",
+     "c": [
+      400,
+      220,
+      1000,
+      220
+     ],
+     "move": 20,
+     "sight": 10,
+     "light": 10,
+     "sound": 0,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "fence"
+      }
+     }
+    },
+    {
+     "_id": "eWeyHUYV0OwjT7j3",
+     "c": [
+      1100,
+      700,
+      1400,
+      700
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "Mkhw0d86oorW5AK5",
+     "c": [
+      1100,
+      700,
+      1100,
+      800
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "SydK6TfO88CCgpIj",
+     "c": [
+      1150,
+      100,
+      1150,
+      280
+     ],
+     "move": 20,
+     "sight": 20,
+     "light": 20,
+     "sound": 20,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "wall"
+      }
+     }
+    },
+    {
+     "_id": "GQry7eHOcabZ1mTV",
+     "c": [
+      300,
+      1000,
+      400,
+      1000
+     ],
+     "move": 20,
+     "sight": 0,
+     "light": 0,
+     "sound": 10,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "window"
+      }
+     }
+    },
+    {
+     "_id": "mKcEuOlP6EtmWEFJ",
+     "c": [
+      900,
+      1000,
+      1000,
+      1000
+     ],
+     "move": 20,
+     "sight": 0,
+     "light": 0,
+     "sound": 10,
+     "door": 0,
+     "dir": 0,
+     "ds": 0,
+     "flags": {
+      "openizakaya": {
+       "kind": "window"
+      }
+     }
+    }
+   ],
+   "lights": [
+    {
+     "_id": "YefE2C2tAu9WjGxN",
+     "x": 160,
+     "y": 500,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ff8a30",
+      "alpha": 0.35,
+      "animation": {
+       "type": "torch",
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "fire"
+      }
+     }
+    },
+    {
+     "_id": "qoI0k0kZw4YKGJSi",
+     "x": 650,
+     "y": 470,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ffd08a",
+      "alpha": 0.35,
+      "animation": {
+       "type": null,
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "lantern"
+      }
+     }
+    },
+    {
+     "_id": "g8G4UJeEmu3JYTVt",
+     "x": 1140,
+     "y": 490,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ffd08a",
+      "alpha": 0.35,
+      "animation": {
+       "type": null,
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "lantern"
+      }
+     }
+    },
+    {
+     "_id": "ImwVYaWZMQRBIguu",
+     "x": 1260,
+     "y": 860,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 4.9,
+      "dim": 9.8,
+      "color": "#ffc870",
+      "alpha": 0.25,
+      "animation": {
+       "type": "torch",
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "candle"
+      }
+     }
+    },
+    {
+     "_id": "cW4cuv4qEMDPGCA9",
+     "x": 1290,
+     "y": 190,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 4.9,
+      "dim": 9.8,
+      "color": "#ffc870",
+      "alpha": 0.25,
+      "animation": {
+       "type": "torch",
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "candle"
+      }
+     }
+    },
+    {
+     "_id": "6C6cX5CqyW80sAxJ",
+     "x": 1560,
+     "y": 180,
+     "rotation": 0,
+     "walls": true,
+     "vision": false,
+     "hidden": false,
+     "config": {
+      "bright": 14.8,
+      "dim": 29.5,
+      "color": "#ffd08a",
+      "alpha": 0.35,
+      "animation": {
+       "type": null,
+       "speed": 2,
+       "intensity": 2
+      }
+     },
+     "flags": {
+      "openizakaya": {
+       "kind": "lantern"
+      }
+     }
+    }
+   ],
+   "regions": [
+    {
+     "_id": "A25FUeNq0OEZl1Rt",
+     "name": "Posto 1 · la panca del focolare",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 250,
+       "y": 640,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 1,
+       "area": "hearth"
+      }
+     }
+    },
+    {
+     "_id": "QInQpO77GM53FL16",
+     "name": "Posto 2 · la panca del focolare",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 250,
+       "y": 520,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 2,
+       "area": "hearth"
+      }
+     }
+    },
+    {
+     "_id": "00K8P1uHA6hQVKIP",
+     "name": "Posto 3 · la panca del focolare",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 340,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 3,
+       "area": "hearth"
+      }
+     }
+    },
+    {
+     "_id": "geQBoJa6IwCNink0",
+     "name": "Posto 4 · il tavolo lungo",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 500,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 4,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "gusZmc00kGUPV4u8",
+     "name": "Posto 5 · il tavolo lungo",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 650,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 5,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "mCivRcYxs2P6nyJK",
+     "name": "Posto 6 · il tavolo lungo",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 800,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 6,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "IsOEeCtaqWAFxBQm",
+     "name": "Posto 7 · il tavolo lungo",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 500,
+       "y": 580,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 7,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "YsIJADzxWqgK8kYE",
+     "name": "Posto 8 · il tavolo lungo",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 650,
+       "y": 580,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 8,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "cmbK5n7duA1WDQHh",
+     "name": "Posto 9 · il tavolo lungo",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 800,
+       "y": 580,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 9,
+       "area": "table"
+      }
+     }
+    },
+    {
+     "_id": "qEzPhsjps2VAUCIP",
+     "name": "Posto 10 · il banco",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1030,
+       "y": 360,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 10,
+       "area": "counter"
+      }
+     }
+    },
+    {
+     "_id": "GK4Lk1AtGSKT2fjj",
+     "name": "Posto 11 · il banco",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1030,
+       "y": 480,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 11,
+       "area": "counter"
+      }
+     }
+    },
+    {
+     "_id": "WaenRdfsQUnvg2aS",
+     "name": "Posto 12 · il banco",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1030,
+       "y": 620,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 12,
+       "area": "counter"
+      }
+     }
+    },
+    {
+     "_id": "4swSwoeTGGk1LgrE",
+     "name": "Posto 13 · il Nido",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1200,
+       "y": 850,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 13,
+       "area": "nook"
+      }
+     }
+    },
+    {
+     "_id": "k0g9F2Gw40OG2mKr",
+     "name": "Posto 14 · il Nido",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1320,
+       "y": 850,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 14,
+       "area": "nook"
+      }
+     }
+    },
+    {
+     "_id": "2EVUT06hqoLEucMy",
+     "name": "Posto 15 · il Cantuccio",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1230,
+       "y": 200,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 15,
+       "area": "snug"
+      }
+     }
+    },
+    {
+     "_id": "2C6mioD9Ek9N8blk",
+     "name": "Posto 16 · il Cantuccio",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1340,
+       "y": 200,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 16,
+       "area": "snug"
+      }
+     }
+    },
+    {
+     "_id": "iIRBDpiD88shf8Q3",
+     "name": "Posto 17 · la galleria",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 580,
+       "y": 160,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 17,
+       "area": "gallery"
+      }
+     }
+    },
+    {
+     "_id": "uw4LLygy4uNjW4yJ",
+     "name": "Posto 18 · la galleria",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 820,
+       "y": 160,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 18,
+       "area": "gallery"
+      }
+     }
+    },
+    {
+     "_id": "AK0rXuCXGqfnjwJK",
+     "name": "Posto 19 · il cortile",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1550,
+       "y": 320,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 19,
+       "area": "yard"
+      }
+     }
+    },
+    {
+     "_id": "OG6ZeWCjswcEdx1t",
+     "name": "Posto 20 · il cortile",
+     "color": "#d9a640",
+     "shapes": [
+      {
+       "type": "circle",
+       "x": 1550,
+       "y": 650,
+       "radius": 50,
+       "hole": false
+      }
+     ],
+     "elevation": {
+      "bottom": null,
+      "top": null
+     },
+     "behaviors": [],
+     "visibility": 0,
+     "locked": false,
+     "flags": {
+      "openizakaya": {
+       "seat": 20,
+       "area": "yard"
+      }
+     }
+    }
+   ],
+   "tokens": [],
+   "notes": [],
+   "drawings": [],
+   "tiles": [],
+   "sounds": [],
+   "templates": [],
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "venue": "crooked-milestone",
+     "tavern": "crooked-milestone",
+     "lang": "it",
+     "spots": [
+      {
+       "seat": 1,
+       "area": "hearth",
+       "name": "la panca del focolare, 1",
+       "x": 250,
+       "y": 640,
+       "r": 50
+      },
+      {
+       "seat": 2,
+       "area": "hearth",
+       "name": "la panca del focolare, 2",
+       "x": 250,
+       "y": 520,
+       "r": 50
+      },
+      {
+       "seat": 3,
+       "area": "hearth",
+       "name": "la panca del focolare, 3",
+       "x": 340,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 4,
+       "area": "table",
+       "name": "il tavolo lungo, 4",
+       "x": 500,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 5,
+       "area": "table",
+       "name": "il tavolo lungo, 5",
+       "x": 650,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 6,
+       "area": "table",
+       "name": "il tavolo lungo, 6",
+       "x": 800,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 7,
+       "area": "table",
+       "name": "il tavolo lungo, 7",
+       "x": 500,
+       "y": 580,
+       "r": 50
+      },
+      {
+       "seat": 8,
+       "area": "table",
+       "name": "il tavolo lungo, 8",
+       "x": 650,
+       "y": 580,
+       "r": 50
+      },
+      {
+       "seat": 9,
+       "area": "table",
+       "name": "il tavolo lungo, 9",
+       "x": 800,
+       "y": 580,
+       "r": 50
+      },
+      {
+       "seat": 10,
+       "area": "counter",
+       "name": "il banco, 10",
+       "x": 1030,
+       "y": 360,
+       "r": 50
+      },
+      {
+       "seat": 11,
+       "area": "counter",
+       "name": "il banco, 11",
+       "x": 1030,
+       "y": 480,
+       "r": 50
+      },
+      {
+       "seat": 12,
+       "area": "counter",
+       "name": "il banco, 12",
+       "x": 1030,
+       "y": 620,
+       "r": 50
+      },
+      {
+       "seat": 13,
+       "area": "nook",
+       "name": "il Nido, 13",
+       "x": 1200,
+       "y": 850,
+       "r": 50
+      },
+      {
+       "seat": 14,
+       "area": "nook",
+       "name": "il Nido, 14",
+       "x": 1320,
+       "y": 850,
+       "r": 50
+      },
+      {
+       "seat": 15,
+       "area": "snug",
+       "name": "il Cantuccio, 15",
+       "x": 1230,
+       "y": 200,
+       "r": 50
+      },
+      {
+       "seat": 16,
+       "area": "snug",
+       "name": "il Cantuccio, 16",
+       "x": 1340,
+       "y": 200,
+       "r": 50
+      },
+      {
+       "seat": 17,
+       "area": "gallery",
+       "name": "la galleria, 17",
+       "x": 580,
+       "y": 160,
+       "r": 50
+      },
+      {
+       "seat": 18,
+       "area": "gallery",
+       "name": "la galleria, 18",
+       "x": 820,
+       "y": 160,
+       "r": 50
+      },
+      {
+       "seat": 19,
+       "area": "yard",
+       "name": "il cortile, 19",
+       "x": 1550,
+       "y": 320,
+       "r": 50
+      },
+      {
+       "seat": 20,
+       "area": "yard",
+       "name": "il cortile, 20",
+       "x": 1550,
+       "y": 650,
+       "r": 50
+      }
+     ],
+     "ref": "crooked-milestone@1"
+    }
+   }
+  }
+ ],
+ "journal": [
+  {
+   "_id": "AcQbnmJbieoZdEPA",
+   "name": "Il Miliario Storto — crediti",
+   "folder": "2sGkODmko0wdvEey",
+   "sort": 0,
+   "ownership": {
+    "default": 2
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "credits",
+     "tavern": "crooked-milestone"
+    }
+   },
+   "pages": [
+    {
+     "_id": "OmchwRRyceGoGunv",
+     "name": "Il Miliario Storto — crediti",
+     "type": "text",
+     "text": {
+      "content": "<p>Il Miliario Storto (The Crooked Milestone), di Marco Montanari. Licenza CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); github.com/sirmmo/openizakaya.</p><p>Funziona con qualunque sistema; suggerimenti facoltativi per giochi compatibili con la 5e tramite l’SRD 5.2.1.</p><p>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.</p><p>La taverna gira sul GM runner di OpenIzakaya (github.com/sirmmo/openizakaya), GPL-3.0-or-later.</p><p>Nessuna grafica acquistata: la pianta è disegnata dalla pianta segnaposto del modulo.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "2WkzffvrmKc4NSGx",
+   "name": "Il Miliario Storto — per i giocatori",
+   "folder": "2sGkODmko0wdvEey",
+   "sort": 100,
+   "ownership": {
+    "default": 2
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "players",
+     "tavern": "crooked-milestone"
+    }
+   },
+   "pages": [
+    {
+     "_id": "Sc9fJHVZ4In6tLp0",
+     "name": "La lavagna",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Birra leggera</strong> — leggera e debole, per la sete: 2 mr</li><li><strong>Birra</strong> — scura, fatta nel cortile: 4 mr <em>(scaldato, dalla botte, dalla cantina)</em></li><li><strong>Sidro</strong> — dai frutteti della Strada del Mulino: 4 mr <em>(scaldato, dalla botte, dalla cantina)</em></li><li><strong>Idromele</strong> — miele d’erica, una coppa piccola: 1 ma <em>(scaldato, dalla botte, dalla cantina)</em></li><li><strong>Mosto di mele</strong> — mele spremute, senza alcol: 3 mr <em>(scaldato, dalla botte, dalla cantina)</em></li><li><strong>Tè del focolare</strong> — nero e affumicato, senza alcol: 2 mr</li><li><strong>Infuso di menta e ortica</strong> — verde, un po’ amaro, senza alcol: 2 mr</li><li><strong>Stufato del giorno</strong> — quel che ha mandato il mercato, nella pentola grande: 8 mr</li><li><strong>Pane e formaggio</strong> — c’è sempre: 5 mr</li><li><strong>Torta di montone e orzo</strong> — una torta piccola, calda di forno: 1 ma 2 mr</li><li><strong>Pagnotta del Miliario</strong> — il piatto della casa: una pagnotta tonda cotta attorno a cipolle e formaggio: 1 ma 5 mr</li><li><strong>Focaccine d’avena al miele</strong> — l’ultima cosa che esce dal forno: 4 mr</li></ul>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "kufwcM4imOeWdNfT",
+     "name": "Dove sedersi",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>la panca del focolare</strong> (posti 1, 2, 3): calda, accanto al miliario; il posto 3 è in fondo al tavolo lungo</li><li><strong>il tavolo lungo</strong> (posti 4, 5, 6, 7, 8, 9): sei posti, tre di fronte a tre; la galleria ci guarda sopra</li><li><strong>il banco</strong> (posti 10, 11, 12): tre sgabelli; l’ultimo (12) ha le spalle contro la parete sottile del Nido</li><li><strong>il Nido</strong> (posti 13, 14): una nicchia per due, tranquilla; si sente solo da dentro, o dall’ultimo sgabello del banco</li><li><strong>il Cantuccio</strong> (posti 15, 16): una nicchia vicino alla porta del cortile, tranquilla e piena di spifferi</li><li><strong>la galleria</strong> (posti 17, 18): un ballatoio sopra il tavolo lungo: senti il tavolo di sotto senza farne parte</li><li><strong>il cortile</strong> (posti 19, 20): fuori, vicino alla stalla: il montatoio e l’abbeveratoio; dove si fuma la pipa</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "COCivmVFCwoIAhgT",
+   "name": "Il Miliario Storto — il quadro per il master",
+   "folder": "40OaiwBG6g5G6r5t",
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-overview",
+     "tavern": "crooked-milestone"
+    }
+   },
+   "pages": [
+    {
+     "_id": "Y2zmrA2qsABB5EZ7",
+     "name": "Come condurla",
+     "type": "text",
+     "text": {
+      "content": "<p>Una serata in taverna con una storia sotto, per qualunque sistema.</p><p>Apri la finestra della Taverna (il boccale nei controlli dei token, o /tavern in chat). Scegli questa taverna, la lingua, un seme e i personaggi che vengono, poi apri la prima serata.</p><p>Metti su la scena del locale e lascia che i giocatori spostino i loro token sui posti: dove siede un personaggio decide chi può origliare. Le tue mosse valgono subito; quelle di un giocatore sono richieste che accetti.</p><p>Segui il prossimo passo (dice cosa fare e perché), fai passare il tempo, fai raccontare le storie dei clienti fissi quando vanno bene per il tavolo, e accetta o rifiuta le richieste dei giocatori.</p><p>Quello che sente il tavolo va in chat. Quello che origlia un personaggio va sussurrato al suo giocatore e resta nel suo taccuino. Quello che devi sapere solo tu va nel diario del master della taverna, mai in chat.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "Q8aY9EyngAJGKPRb",
+     "name": "La corrente sotterranea",
+     "type": "text",
+     "text": {
+      "content": "<p>Trent’anni fa il Ponte dei Nove Archi portava la Strada Bassa lungo il fiume fino alla costa in due giorni. Aldous Varrow pagò degli uomini per scalzarne il nono pilone; la piena di primavera fece il resto. Costruì il ponte del pedaggio, ottenne una carta valida «finché nessun’altra strada attraversa il fiume entro un giorno di cavallo», e fece scalpellare via la quarta faccia del miliario. La vedova Edda sta morendo e vuole confessare; il nipote Corin tiene il pedaggio, il podestà cena con lui, e le guardie rimandano indietro la gente «per la bestia», una storia messa in giro dal casello. Quattro settimane fa Teodor Ilun, rilevatore mandato dai paesi della costa, trovò percorribile il guado al nono arco; i cavalieri dei Varrow lo ferirono sulla strada, e ora giace con una gamba rotta tra i tagliatori di canne presso il ponte annegato, che non osano spostarlo oltre le pattuglie. Se il gruppo dimostra che la Strada Bassa è percorribile prima che la carta sia rinnovata, o porta alla luce la confessione di Edda o il vecchio registro, il pedaggio cade. Fin dove arrivare lo decide il master: una faccenda di paese, o un’avventura di strada.</p><ul><li>Corin Varrow, il gabelliere, trent’anni: affascinante in pubblico, spaventato in privato; non ha scalzato niente, ma farà molto per tenere ciò che il nonno ha vinto.</li><li>Edda Varrow, la vedova, ottantadue anni, tossisce al casello; sapeva, e per trent’anni non ha detto niente.</li><li>Il podestà Haskett, il funzionario della città: pigro più che malvagio, e nutrito ogni settimana al casello.</li><li>Teodor Ilun, il rilevatore, trentun anni, fratello di Sefa: vivo, gamba rotta, nascosto dai tagliatori di canne al nono arco.</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "WUrFWlyaegL9ACQA",
+     "name": "I clienti fissi",
+     "type": "text",
+     "text": {
+      "content": "<h3>Ama Sorrel</h3><p>erborista, cinquantacinque anni, sa di canfora</p><p><em>Come appare agli sconosciuti:</em> una donna robusta con la treccia grigia e due cesti, che sa di canfora</p><p><strong>Segreto:</strong> Ha capito cosa vuole confessare la vedova, e ha paura di cosa farà Corin.</p><p><strong>Vuole:</strong> Radice grigia per la sua paziente, e un testimone al suo capezzale.</p><h3>Brannoc Hale</h3><p>riscuote i debiti per il casello, quarantasei anni, chiede scusa alle porte</p><p><em>Come appare agli sconosciuti:</em> un omone col cappotto grigio che chiede scusa allo stipite</p><p><strong>Segreto:</strong> Ha la vecchia pagina del registro nel cappotto e potrebbe aprire la cassaforte con una chiave presa in prestito.</p><p><strong>Vuole:</strong> Smettere di riscuotere senza che nessuno si faccia male.</p><h3>Oduya Fenn</h3><p>guardia di carovana in pensione, sessantun anni, conta tutto</p><p><em>Come appare agli sconosciuti:</em> una donna alta con una sciarpa bianca di sale, sui sessanta, che conta i passi</p><p><strong>Segreto:</strong> Ha visto il sabotaggio a diciannove anni e per trent’anni si è detta che ricordava male.</p><p><strong>Vuole:</strong> Vedere il nono pilone alla luce del giorno, ed esserne sicura.</p><h3>Pell Quillan</h3><p>scrivano, trentaquattro anni, inchiostro fino alle nocche</p><p><em>Come appare agli sconosciuti:</em> un uomo magro con l’inchiostro fino alle nocche, che stringe un tubo da mappe di cuoio</p><p><strong>Segreto:</strong> Lo pagano per falsificare la copia, ed è troppo onesto per farlo bene.</p><p><strong>Vuole:</strong> Una mappa vera su un muro, e nessuno che si faccia male per questo.</p><h3>Sefa Ilun</h3><p>vetraia dei paesi della costa, ventotto anni, aspetta qualcuno</p><p><em>Come appare agli sconosciuti:</em> una giovane con un cappotto di taglio costiero che ordina due tazze</p><p><strong>Segreto:</strong> La lettera del fratello la metteva in guardia dal casello; in città non ha detto a nessuno chi è.</p><p><strong>Vuole:</strong> Suo fratello, vivo.</p>",
+      "format": 1
+     },
+     "sort": 300,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "UGkHdJwF4q3CK8uE",
+     "name": "Voci",
+     "type": "text",
+     "text": {
+      "content": "<ul><li>Dopo la Notte della Carta il pedaggio aumenta di un terzo su ogni carro: è nella nuova tariffa. — <strong>vera</strong>: Corin ha bisogno di soldi: lo stesso ponte del pedaggio ha bisogno di riparazioni che non può pagare.</li><li>Dalla strada delle colline si vede il vecchio Ponte dei Nove Archi: quasi tutti gli archi sono ancora in piedi nel fiume. — <strong>vera</strong>: Sette archi su nove sono in piedi; il nono è quello rotto, accanto al guado.</li><li>Alla vecchia stazione del guado sulla Strada Bassa, il rilevatore ha bevuto tè affumicato, è sceso lungo il fiume e non è più risalito. — <strong>vera</strong>: La guardiana della stazione è onesta e spaventata; ha visto i cavalieri dei Varrow seguirlo giù.</li><li>Si parla di una bestia nel ponte annegato che si è presa un ambulante la primavera scorsa. — <strong>falsa</strong>: Non c’è nessuna bestia. La storia l’ha messa in giro il casello; l’ambulante si è trasferito sulla costa.</li><li>Le guardie rimandano indietro i viaggiatori alla porta della Strada Bassa, «per la bestia», con ordini sigillati al casello. — <strong>mezza verità</strong>: Gli ordini sono veri; la bestia no. La sergente lo sospetta.</li><li>Il podestà cena al casello ogni settimana. — <strong>vera</strong>: Ogni settimana, e non paga mai.</li><li>Una pellegrina ha visto di notte delle lanterne muoversi sul fiume, laggiù dov’è il vecchio ponte. — <strong>vera</strong>: Le lanterne dei tagliatori di canne, e certe notti i cavalieri dei Varrow che sorvegliano il guado.</li><li>Al pozzo dicono che la vedova del casello è maledetta, e di notte urla del fiume. — <strong>falsa</strong>: Nessuna maledizione: una vecchia malata con un ricordo colpevole.</li><li>La canzone dei traghettatori: «Contane nove per gli annegati, e una per la pietra, e una per la mano che fu pagata»; l’ultima strofa è venuta dopo la caduta del ponte. — <strong>mezza verità</strong>: I traghettatori avevano indovinato la mano pagata; nessuno è annegato.</li><li>Il casello possiede il terreno della locanda; dopo la Notte della Carta l’affitto raddoppia. — <strong>vera</strong>: Se la carta cade, anche il diritto del casello sul terreno della locanda si può mettere in dubbio.</li><li>Joss dice che cent’anni di pioggia hanno consumato la quarta faccia del miliario. — <strong>falsa</strong>: Scalpellata, trent’anni fa, per ordine di Aldous Varrow.</li><li>Kit canticchia una vecchia canzone del traghetto: «…nove per gli annegati, e una per la pietra, e una per la mano che fu pagata…» — <strong>mezza verità</strong>: Un frammento della canzone dei traghettatori; vedi r_song.</li><li>La vecchia tacca delle strade della zia Bet ne conta cinque: la quinta è «Strada Bassa, sette leghe, fino alla costa». — <strong>vera</strong>: Sette leghe: entro un giorno di cavallo, proprio come dice la carta.</li><li>Ama cura una vecchia al casello che tossisce tutta la notte; il nipote paga bene e ascolta male. — <strong>vera</strong>: La paziente è Edda Varrow.</li><li>La radice grigia darebbe sollievo alla paziente di Ama; cresce solo su pietra vecchia e bagnata, dove l’acqua scorre tutto l’anno. — <strong>vera</strong>: La radice grigia calma la tosse; non la guarisce. Cresce fitta sugli archi annegati.</li><li>La vedova Varrow vuole un testimone prima della Notte della Carta: qualcuno che sappia scrivere quel che dice, e che non sia di famiglia. — <strong>vera</strong>: Edda vuole confessare prima che il nipote rinnovi la carta a nome del marito.</li><li>Nella febbre la vedova ripete: «il nono pilone, Aldous, il nono.» Aldous era il marito, che fondò il pedaggio. — <strong>vera</strong>: Rivive la notte in cui seppe cosa aveva pagato Aldous.</li><li>Brannoc Hale riscuote i debiti per il casello dei Varrow, e non beve nel tempo del casello. — <strong>vera</strong>: Riscuote da undici anni e lo detesta.</li><li>Brannoc paga di tasca sua i debiti di alcuni carrettieri col casello, e il casello non deve saperlo. — <strong>vera</strong>: Se Corin lo scopre, Brannoc è licenziato e i Tallow perdono il carro.</li><li>Brannoc ha trovato una vecchia pagina del casello: «Primavera della piena. Agli uomini del pilone, per il nono: pagato per intero.» — <strong>vera</strong>: La pagina è il pagamento agli uomini che scalzarono il nono pilone.</li><li>Il resto del registro del casello di quell’anno è in una cassaforte sotto il pavimento della sala dei conti; la chiave ce l’ha Corin Varrow. — <strong>vera</strong>: Il registro dice i nomi degli uomini, la somma e la data. Corin non l’ha mai letto.</li><li>Oduya ha guidato gli ultimi carri sul Ponte dei Nove Archi, sulla Strada Bassa, la primavera che cadde. — <strong>vera</strong>: Ha davvero guidato gli ultimi carri; era la mattina prima che cadesse il nono arco.</li><li>La notte prima che il ponte cadesse, Oduya vide uomini con picconi e una lanterna schermata al nono pilone. — <strong>vera</strong>: Uomini pagati dai Varrow, che scalzavano il pilone. Uno di loro è ancora vivo, vedovo di una traghettatrice sulla costa.</li><li>Pell copia il rilievo delle strade per l’ufficio del podestà, dai fogli del rilevatore. — <strong>vera</strong>: Teodor ha mandato avanti i fogli con la staffetta prima di scendere per la strada del fiume.</li><li>Il cancelliere del podestà vuole che Pell lasci fuori una strada dalla copia del rilievo: «il foglio è troppo affollato». — <strong>vera</strong>: Il cancelliere è pagato da Corin Varrow; il podestà lo sa e preferisce non saperlo.</li><li>Il foglio del rilievo di Pell, vecchio di quattro settimane, segna la vecchia Strada Bassa lungo il fiume come percorribile, con un guado. — <strong>vera</strong>: La Strada Bassa a fine estate si percorre a piedi e con carri leggeri, dal guado del nono arco.</li><li>Sul margine del rilievo: «Guado al nono arco, al ginocchio a fine estate. Non ditelo a nessuno del casello.» — <strong>vera</strong>: Teodor aveva capito che il casello non voleva che si trovasse il guado; aveva ragione.</li><li>Ogni sera Sefa ordina due tazze di tè del focolare nel Nido e ne lascia una per qualcuno che non arriva. — <strong>vera</strong>: La seconda tazza è per Teodor.</li><li>Il fratello di Sefa, Teodor Ilun, ha disegnato il rilievo che Pell copia; è sceso per la strada del fiume a finirlo e non è tornato. — <strong>vera</strong>: Teodor è vivo: vedi il sottofondo.</li><li>La lettera di Teodor: qualcosa sulla strada del fiume renderà ricchi i paesi della costa e molto povera una famiglia; stare lontani dal casello. — <strong>vera</strong>: La «famiglia» sono i Varrow.</li><li>L’ultima pagina di Teodor: «tagliatori di canne vicino al nono arco, brava gente, tè affumicato.» — <strong>vera</strong>: È lì, nella capanna dei tagliatori di canne, con una gamba rotta.</li></ul>",
+      "format": 1
+     },
+     "sort": 400,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "UQxH3NRFQGMmzV6x",
+     "name": "Agganci",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Giù per la Strada Bassa</strong> (Oduya): Oduya guiderà chi viene giù per la Strada Bassa fino al nono arco, due giorni, dalla prima luce. <em>Un’avventura di strada: il guado, i cavalieri dei Varrow, i tagliatori di canne, Teodor. Percorrerla dimostra che la strada è percorribile.</em></li><li><strong>Una copia fedele</strong> (Pell): Pell ha una copia fedele del rilievo, col guado, e vuole che arrivi dove sarà creduta. <em>La gilda dei paesi della costa, o la piazza a mezzanotte quando si legge la carta. Corin vorrà riavere la copia.</em></li><li><strong>Radice grigia e un testimone</strong> (Ama): Ama chiede radice grigia dagli archi annegati, e qualcuno che faccia da testimone e scriva quel che dice la vedova Varrow. <em>Dalla cucina del casello con la chiave di Ama; Edda confessa se il gruppo è gentile e onesto con lei.</em></li><li><strong>La cassaforte</strong> (Brannoc): Il resto del vecchio registro è nella cassaforte del casello, sotto il pavimento della sala dei conti. <em>Un furto o una trattativa: Brannoc può far entrare il gruppo nella sala dei conti; Corin ha la chiave a una catenella.</em></li><li><strong>Non qui dentro</strong> (Brannoc): Due uomini del casello vogliono portare Brannoc in cortile la Notte della Carta. <em>La rissa che può succedere. Si può calmare a parole, fermare con le guardie, o combattere in cortile (mai dentro: Wenna non lo permette).</em></li><li><strong>Trovare Teodor</strong> (Sefa): Sefa scende per la Strada Bassa all’alba a cercare il fratello, e pagherà in argento della costa chi l’accompagna. <em>È vivo nella capanna dei tagliatori di canne al nono arco; certe notti i cavalieri dei Varrow sorvegliano il guado.</em></li><li><strong>Di chi è il terreno?</strong> (Wenna): Wenna vorrebbe sapere di chi è il terreno della locanda prima di firmare qualcosa. <em>Se cade la carta, cade anche l’affitto. L’atto della zia Bet in soffitta dice che il terreno della pietra non è mai stato venduto.</em></li></ul>",
+      "format": 1
+     },
+     "sort": 500,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "COm0swDzmkbL2Nix",
+     "name": "Leve",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Una stanza per la notte</strong>: La stanza sul retro sopra la cucina, calda, due letti: 5 ma a notte; il fienile comune, 1 ma.</li><li><strong>Stalla</strong>: Un box asciutto e avena: 1 ma a notte per cavallo. Kit lo striglia per un rame.</li><li><strong>Portare una lettera</strong>: Wenna ha bisogno di far arrivare una lettera alla gilda dei paesi della costa, senza clamore: 3 ma e un pasto.</li><li><strong>La porta della cantina</strong>: Joss dice che qualcosa rosicchia il vecchio scolo della cantina, e offre la cena in cambio di un’occhiata.</li><li><strong>Lo stagnino conosce ogni locanda</strong>: Per un sidro, lo stagnino ti dice una locanda su qualunque strada e chi la tiene.</li><li><strong>Una sergente con dei dubbi</strong>: La guardia non crede alla bestia; trattata con franchezza, una volta guarda dall’altra parte alla porta della Strada Bassa.</li><li><strong>La tacca della zia Bet</strong>: Wenna presta la vecchia tacca delle strade: la prova, nel legno, che la Strada Bassa veniva contata, sette leghe.</li><li><strong>Fuori, in cortile</strong>: I guai dentro vanno fuori in cortile: Wenna sbarra la porta dietro di loro e manda Kit a chiamare le guardie.</li></ul>",
+      "format": 1
+     },
+     "sort": 600,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "s6NMavF0SWMv5hFf",
+     "name": "Metterla nel tuo mondo",
+     "type": "text",
+     "text": {
+      "content": "<p>Va bene qualunque fiume con una città di crocevia: rinomina la città (Wendle Cross), il fiume (il Wendle) e i paesi della costa come serve. In un mondo di OpenFantasyMap, metti la locanda a un incrocio di strade in una città di mercato accanto a un fiume, scegli un ponte in rovina a valle (o disegnalo), e fai seguire alla Strada Bassa il fiume fino al prossimo insediamento costiero; le distanze sul miliario sono quelle della mappa.</p>",
+      "format": 1
+     },
+     "sort": 700,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "8iyshZnQw2RF7t07",
+     "name": "Suggerimenti di regole facoltativi (SRD 5.2.1)",
+     "type": "text",
+     "text": {
+      "content": "<p>Suggerimenti facoltativi per un tavolo di quinta edizione. Ogni prova è un suggerimento; la storia funziona senza tirare niente.</p><ul><li>DC 12 Wisdom (Insight): Non ricorda male niente; ha paura di quella strada, non della distanza.</li><li>DC 13 Intelligence (Investigation): Sotto la fuliggine la faccia liscia mostra i colpi dritti di uno scalpello: tagliata, non consumata.</li><li>DC 12 Wisdom (Insight): La sergente non crede alla bestia, e si vergogna degli ordini.</li><li>DC 14 Intelligence (History): L’anno sulla pagina è la primavera in cui cadde il ponte; la mano è quella di Aldous Varrow sulla carta del pedaggio.</li><li>DC 10 Wisdom (Insight): Aspetta qualcuno di famiglia, e ha paura per lui, non per sé.</li><li>DC 12 Wisdom (Medicine): Una tosse che consuma: la radice grigia darebbe sollievo, non la cura. La paziente ha settimane.</li><li>DC 12 Intelligence (Investigation): Matita leggera sulla copia di Pell, di un’altra mano: la strada del fiume barrata, «omettere».</li><li>DC 13 Wisdom (Perception): Fango sugli stivali della corriera: l’argilla grigia della riva, fresca. È passata dalla porta della Strada Bassa, non dal pedaggio.</li><li>DC 13 Charisma (Persuasion): Se gli si parla chiaro, uno degli uomini in grigio molla la sedia: deve un conto a Brannoc.</li><li>DC 15 Charisma (Intimidation): Affrontati davanti a tutta la sala, i due uomini arretrano verso la porta, e aspettano il cortile.</li></ul><p>Se gli ufficiali vengono alle mani in cortile, usa il Tough dell’SRD per ognuno degli uomini in grigio (o la Guard per le guardie, se intervengono). Nessuno sguaina una lama se non lo fa un giocatore.</p><p>Alloggio e cibo sono nelle monete del modulo (mr, ma, mo). Una serata di buone conversazioni può valere l’Ispirazione Eroica per chi ha ascoltato bene; mai per aver bevuto.</p><p>This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.</p>",
+      "format": 1
+     },
+     "sort": 800,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "6k7YzYKfAEJEoxrN",
+   "name": "Serata 1 — La vigilia del mercato (master)",
+   "folder": "40OaiwBG6g5G6r5t",
+   "sort": 100,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 1
+    }
+   },
+   "pages": [
+    {
+     "_id": "gaocLfGWyYn2TCmi",
+     "name": "Stasera",
+     "type": "text",
+     "text": {
+      "content": "<p>Tutti i clienti fissi vengono per la prima volta. Semina i nomi; lascia che i giocatori scelgano i posti. Il discorso dell’agente con Brannoc dà gli archi e il pedaggio.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "IqJ8WNMdWOuIG7IS",
+     "name": "Chi può portare una storia",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-1 “Pietra vecchia e bagnata”</li><li><strong>Brannoc Hale</strong>: brannoc-1 “Il conto di qualcuno”</li><li><strong>Oduya Fenn</strong>: oduya-1 “La faccia liscia”</li><li><strong>Pell Quillan</strong>: pell-1 “Un foglio affollato”</li><li><strong>Sefa Ilun</strong>: sefa-1 “Due tazze”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "wmpHoqQvyyXJD67Q",
+   "name": "Serata 2 — Il temporale (master)",
+   "folder": "40OaiwBG6g5G6r5t",
+   "sort": 200,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 2
+    }
+   },
+   "pages": [
+    {
+     "_id": "8wWrafkjqrX4LSpf",
+     "name": "Stasera",
+     "type": "text",
+     "text": {
+      "content": "<p>Tre conversazioni insieme (Oduya e Pell; Pell e Sefa; Ama e Brannoc), le guardie e il corriere. Nessuno sente tutto: lascia che i giocatori si dividano.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "uoSL01I7iwAm3k3P",
+     "name": "Chi può portare una storia",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-1 “Pietra vecchia e bagnata”, ama-2 “Un testimone”</li><li><strong>Brannoc Hale</strong>: brannoc-1 “Il conto di qualcuno”, brannoc-2 “Dietro la legatura”</li><li><strong>Oduya Fenn</strong>: oduya-1 “La faccia liscia”, oduya-2 “Una linea su una mappa”</li><li><strong>Pell Quillan</strong>: pell-1 “Un foglio affollato”, pell-2 “Un gancetto su ogni r”</li><li><strong>Sefa Ilun</strong>: sefa-1 “Due tazze”, sefa-2 “La lettera”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "yegRwThSkssTu02W",
+   "name": "Serata 3 — La Fiera delle Lanterne (master)",
+   "folder": "40OaiwBG6g5G6r5t",
+   "sort": 300,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 3
+    }
+   },
+   "pages": [
+    {
+     "_id": "U0o3pcewYgnSHAHD",
+     "name": "Stasera",
+     "type": "text",
+     "text": {
+      "content": "<p>Gli appunti si uniscono: domande per Oduya, Pell, Ama e Brannoc, una tazza per Sefa. Una storia non chiesta stasera è persa.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "YgjgTDDvS8y0MBKH",
+     "name": "Chi può portare una storia",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-2 “Un testimone”, ama-3 “Il nono, Aldous”</li><li><strong>Brannoc Hale</strong>: brannoc-2 “Dietro la legatura”, brannoc-3 “La mano che fu pagata”</li><li><strong>Oduya Fenn</strong>: oduya-2 “Una linea su una mappa”, oduya-3 “Il secondo turno”</li><li><strong>Pell Quillan</strong>: pell-2 “Un gancetto su ogni r”, pell-3 “Il margine”</li><li><strong>Sefa Ilun</strong>: sefa-2 “La lettera”, sefa-3 “Tè affumicato”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "wagUX29ugWwF9W7A",
+     "name": "Agganci che possono venire fuori",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>La cassaforte</strong> (Brannoc): Il resto del vecchio registro è nella cassaforte del casello, sotto il pavimento della sala dei conti. <em>Un furto o una trattativa: Brannoc può far entrare il gruppo nella sala dei conti; Corin ha la chiave a una catenella.</em></li></ul>",
+      "format": 1
+     },
+     "sort": 300,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  },
+  {
+   "_id": "WyrdQRkIGEXbHLFs",
+   "name": "Serata 4 — La Notte della Carta (master)",
+   "folder": "40OaiwBG6g5G6r5t",
+   "sort": 400,
+   "ownership": {
+    "default": 0
+   },
+   "flags": {
+    "openizakaya": {
+     "kind": "gm-evening",
+     "tavern": "crooked-milestone",
+     "n": 4
+    }
+   },
+   "pages": [
+    {
+     "_id": "4S0NXvMKwQbgTLDB",
+     "name": "Stasera",
+     "type": "text",
+     "text": {
+      "content": "<p>Ogni cliente fisso offre un aggancio; Brannoc porta l’affitto e due uomini del casello (la rissa può succedere); Wenna deve decidere dell’affitto. Chiudi sulla strada che sceglie il gruppo.</p>",
+      "format": 1
+     },
+     "sort": 100,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "MuTSAV3LOWchuI3U",
+     "name": "Chi può portare una storia",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Ama Sorrel</strong>: ama-4 “La chiave della cucina”</li><li><strong>Brannoc Hale</strong>: brannoc-4 “Non qui dentro”</li><li><strong>Oduya Fenn</strong>: oduya-4 “Prima luce”</li><li><strong>Pell Quillan</strong>: pell-4 “Una copia fedele”</li><li><strong>Sefa Ilun</strong>: sefa-4 “Da questa parte”</li></ul>",
+      "format": 1
+     },
+     "sort": 200,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    },
+    {
+     "_id": "qayvmPMM0gnaNupE",
+     "name": "Agganci che possono venire fuori",
+     "type": "text",
+     "text": {
+      "content": "<ul><li><strong>Giù per la Strada Bassa</strong> (Oduya): Oduya guiderà chi viene giù per la Strada Bassa fino al nono arco, due giorni, dalla prima luce. <em>Un’avventura di strada: il guado, i cavalieri dei Varrow, i tagliatori di canne, Teodor. Percorrerla dimostra che la strada è percorribile.</em></li><li><strong>Una copia fedele</strong> (Pell): Pell ha una copia fedele del rilievo, col guado, e vuole che arrivi dove sarà creduta. <em>La gilda dei paesi della costa, o la piazza a mezzanotte quando si legge la carta. Corin vorrà riavere la copia.</em></li><li><strong>Radice grigia e un testimone</strong> (Ama): Ama chiede radice grigia dagli archi annegati, e qualcuno che faccia da testimone e scriva quel che dice la vedova Varrow. <em>Dalla cucina del casello con la chiave di Ama; Edda confessa se il gruppo è gentile e onesto con lei.</em></li><li><strong>Non qui dentro</strong> (Brannoc): Due uomini del casello vogliono portare Brannoc in cortile la Notte della Carta. <em>La rissa che può succedere. Si può calmare a parole, fermare con le guardie, o combattere in cortile (mai dentro: Wenna non lo permette).</em></li><li><strong>Trovare Teodor</strong> (Sefa): Sefa scende per la Strada Bassa all’alba a cercare il fratello, e pagherà in argento della costa chi l’accompagna. <em>È vivo nella capanna dei tagliatori di canne al nono arco; certe notti i cavalieri dei Varrow sorvegliano il guado.</em></li></ul>",
+      "format": 1
+     },
+     "sort": 300,
+     "title": {
+      "show": true,
+      "level": 1
+     },
+     "flags": {}
+    }
+   ]
+  }
+ ],
+ "folders": [
+  {
+   "_id": "2sGkODmko0wdvEey",
+   "name": "Il Miliario Storto",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#8a4b1f",
+   "flags": {}
+  },
+  {
+   "_id": "40OaiwBG6g5G6r5t",
+   "name": "Il Miliario Storto — per il master",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "m",
+   "sort": 100,
+   "color": "#6b2c5a",
+   "flags": {}
+  },
+  {
+   "_id": "0SirZKHtYmcHpc0x",
+   "name": "Il Miliario Storto",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "m",
+   "sort": 0,
+   "color": "#8a4b1f",
+   "flags": {}
+  }
+ ],
+ "flags": {
+  "openizakaya": {
+   "tavern": "crooked-milestone",
+   "lang": "it",
+   "cast": [
+    {
+     "who": "wenna",
+     "kind": "host",
+     "name": "Wenna Tarrow",
+     "short": "Wenna",
+     "role": "che manda avanti il Miliario Storto",
+     "looks": "",
+     "_id": "kSWbiQuR4stSta8z"
+    },
+    {
+     "who": "ama",
+     "kind": "regular",
+     "name": "Ama Sorrel",
+     "short": "Ama",
+     "role": "erborista, cinquantacinque anni, sa di canfora",
+     "looks": "una donna robusta con la treccia grigia e due cesti, che sa di canfora",
+     "_id": "KcizR4phq8EtRnMw"
+    },
+    {
+     "who": "brannoc",
+     "kind": "regular",
+     "name": "Brannoc Hale",
+     "short": "Brannoc",
+     "role": "riscuote i debiti per il casello, quarantasei anni, chiede scusa alle porte",
+     "looks": "un omone col cappotto grigio che chiede scusa allo stipite",
+     "_id": "SsMfEljjemDc4uak"
+    },
+    {
+     "who": "oduya",
+     "kind": "regular",
+     "name": "Oduya Fenn",
+     "short": "Oduya",
+     "role": "guardia di carovana in pensione, sessantun anni, conta tutto",
+     "looks": "una donna alta con una sciarpa bianca di sale, sui sessanta, che conta i passi",
+     "_id": "4wkmGyVSwcTBr7h0"
+    },
+    {
+     "who": "pell",
+     "kind": "regular",
+     "name": "Pell Quillan",
+     "short": "Pell",
+     "role": "scrivano, trentaquattro anni, inchiostro fino alle nocche",
+     "looks": "un uomo magro con l’inchiostro fino alle nocche, che stringe un tubo da mappe di cuoio",
+     "_id": "Qu1uj6nbOa01jfQ6"
+    },
+    {
+     "who": "sefa",
+     "kind": "regular",
+     "name": "Sefa Ilun",
+     "short": "Sefa",
+     "role": "vetraia dei paesi della costa, ventotto anni, aspetta qualcuno",
+     "looks": "una giovane con un cappotto di taglio costiero che ordina due tazze",
+     "_id": "0gV1ke2OU2naadBy"
+    }
+   ],
+   "castFolder": "Il Miliario Storto"
+  }
+ }
+}

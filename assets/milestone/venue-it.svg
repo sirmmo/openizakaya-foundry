@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+<defs><pattern id="cob" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="none"/><circle cx="10" cy="10" r="8" fill="#000" opacity="0.06"/><circle cx="30" cy="28" r="9" fill="#fff" opacity="0.05"/></pattern><pattern id="plank" width="100" height="24" patternUnits="userSpaceOnUse"><rect width="100" height="24" fill="none"/><line x1="0" y1="23.5" x2="100" y2="23.5" stroke="#000" stroke-opacity="0.18" stroke-width="1.5"/><line x1="62" y1="0" x2="62" y2="24" stroke="#000" stroke-opacity="0.12" stroke-width="1"/></pattern></defs>
+<rect width="1800" height="1200" fill="#7d7a70"/><rect width="1800" height="1200" fill="url(#cob)"/>
+<polygon points="100,100 1400,100 1400,1000 100,1000" fill="#8a6a46"/>
+<polygon points="100,100 1400,100 1400,1000 100,1000" fill="url(#plank)"/>
+<polygon points="100,300 200,300 200,700 100,700" fill="#6e6458"/>
+<polygon points="400,100 1000,100 1000,220 400,220" fill="#a07c52"/>
+<polygon points="400,100 1000,100 1000,220 400,220" fill="url(#plank)"/>
+<polygon points="1400,100 1700,100 1700,1000 1400,1000" fill="#8d8d84"/>
+<polygon points="1400,100 1700,100 1700,1000 1400,1000" fill="url(#cob)"/>
+<line x1="100" y1="0" x2="100" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="200" y1="0" x2="200" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="300" y1="0" x2="300" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="400" y1="0" x2="400" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="500" y1="0" x2="500" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="600" y1="0" x2="600" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="700" y1="0" x2="700" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="800" y1="0" x2="800" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="900" y1="0" x2="900" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1000" y1="0" x2="1000" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1100" y1="0" x2="1100" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1200" y1="0" x2="1200" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1300" y1="0" x2="1300" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1400" y1="0" x2="1400" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1500" y1="0" x2="1500" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1600" y1="0" x2="1600" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="1700" y1="0" x2="1700" y2="1200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="100" x2="1800" y2="100" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="200" x2="1800" y2="200" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="300" x2="1800" y2="300" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="400" x2="1800" y2="400" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="500" x2="1800" y2="500" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="600" x2="1800" y2="600" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="700" x2="1800" y2="700" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="800" x2="1800" y2="800" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="900" x2="1800" y2="900" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="1000" x2="1800" y2="1000" stroke="#000" stroke-opacity="0.07"/>
+<line x1="0" y1="1100" x2="1800" y2="1100" stroke="#000" stroke-opacity="0.07"/>
+<rect x="100" y="400" width="100" height="200" rx="6" fill="#4a3f36" stroke="#2a1d12" stroke-width="3"/>
+<rect x="112" y="416" width="76" height="168" rx="4" fill="#d9772b" opacity="0.85"/>
+<ellipse cx="260" cy="820" rx="40" ry="40" fill="#9a958a" stroke="#2a1d12" stroke-width="3"/>
+<rect x="420" y="420" width="460" height="100" rx="6" fill="#5b3d22" stroke="#2a1d12" stroke-width="3"/>
+<rect x="1100" y="300" width="80" height="380" rx="6" fill="#5b3d22" stroke="#2a1d12" stroke-width="3"/>
+<ellipse cx="1260" cy="400" rx="40" ry="40" fill="#6b4a2a" stroke="#2a1d12" stroke-width="3"/>
+<ellipse cx="1260" cy="520" rx="40" ry="40" fill="#6b4a2a" stroke="#2a1d12" stroke-width="3"/>
+<rect x="1180" y="895" width="160" height="70" rx="6" fill="#5b3d22" stroke="#2a1d12" stroke-width="3"/>
+<rect x="1205" y="100" width="160" height="60" rx="6" fill="#5b3d22" stroke="#2a1d12" stroke-width="3"/>
+<rect x="280" y="100" width="80" height="120" rx="6" fill="#6e5236" stroke="#2a1d12" stroke-width="3"/>
+<line x1="280" y1="120" x2="360" y2="120" stroke="#2a1d12" stroke-width="2"/>
+<line x1="280" y1="140" x2="360" y2="140" stroke="#2a1d12" stroke-width="2"/>
+<line x1="280" y1="160" x2="360" y2="160" stroke="#2a1d12" stroke-width="2"/>
+<line x1="280" y1="180" x2="360" y2="180" stroke="#2a1d12" stroke-width="2"/>
+<line x1="280" y1="200" x2="360" y2="200" stroke="#2a1d12" stroke-width="2"/>
+<rect x="1580" y="580" width="80" height="140" rx="6" fill="#4f6670" stroke="#2a1d12" stroke-width="3"/>
+<rect x="1580" y="280" width="80" height="80" rx="6" fill="#7a6a52" stroke="#2a1d12" stroke-width="3"/>
+<line x1="600" y1="1000" x2="700" y2="1000" stroke="#a8743c" stroke-width="10" stroke-linecap="round"/>
+<line x1="1400" y1="150" x2="1400" y2="250" stroke="#a8743c" stroke-width="10" stroke-linecap="round"/>
+<line x1="100" y1="100" x2="1400" y2="100" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="100" y1="100" x2="100" y2="1000" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="100" y1="1000" x2="600" y2="1000" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="700" y1="1000" x2="1400" y2="1000" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="1400" y1="100" x2="1400" y2="150" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="1400" y1="250" x2="1400" y2="500" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="1400" y1="600" x2="1400" y2="1000" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="1400" y1="500" x2="1400" y2="600" stroke="#a9c6d6" stroke-width="8" stroke-linecap="round"/>
+<line x1="400" y1="220" x2="1000" y2="220" stroke="#3b2a1a" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 10"/>
+<line x1="1100" y1="700" x2="1400" y2="700" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="1100" y1="700" x2="1100" y2="800" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="1150" y1="100" x2="1150" y2="280" stroke="#22180f" stroke-width="14" stroke-linecap="round"/>
+<line x1="300" y1="1000" x2="400" y2="1000" stroke="#a9c6d6" stroke-width="8" stroke-linecap="round"/>
+<line x1="900" y1="1000" x2="1000" y2="1000" stroke="#a9c6d6" stroke-width="8" stroke-linecap="round"/>
+<circle cx="250" cy="640" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="250" y="649" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">1</text>
+<circle cx="250" cy="520" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="250" y="529" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">2</text>
+<circle cx="340" cy="360" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="340" y="369" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">3</text>
+<circle cx="500" cy="360" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="500" y="369" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">4</text>
+<circle cx="650" cy="360" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="650" y="369" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">5</text>
+<circle cx="800" cy="360" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="800" y="369" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">6</text>
+<circle cx="500" cy="580" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="500" y="589" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">7</text>
+<circle cx="650" cy="580" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="650" y="589" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">8</text>
+<circle cx="800" cy="580" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="800" y="589" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">9</text>
+<circle cx="1030" cy="360" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1030" y="369" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">10</text>
+<circle cx="1030" cy="480" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1030" y="489" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">11</text>
+<circle cx="1030" cy="620" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1030" y="629" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">12</text>
+<circle cx="1200" cy="850" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1200" y="859" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">13</text>
+<circle cx="1320" cy="850" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1320" y="859" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">14</text>
+<circle cx="1230" cy="200" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1230" y="209" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">15</text>
+<circle cx="1340" cy="200" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1340" y="209" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">16</text>
+<circle cx="580" cy="160" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="580" y="169" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">17</text>
+<circle cx="820" cy="160" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="820" y="169" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">18</text>
+<circle cx="1550" cy="320" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1550" y="329" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">19</text>
+<circle cx="1550" cy="650" r="36" fill="#e9d9b8" fill-opacity="0.55" stroke="#3a2614" stroke-width="3"/>
+<text x="1550" y="659" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="bold" text-anchor="middle" fill="#3a2614">20</text>
+<text x="280" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" text-anchor="middle" fill="#f6ecd6" stroke="#2a1d12" stroke-width="5" paint-order="stroke">la panca del focolare</text>
+<text x="650" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" text-anchor="middle" fill="#f6ecd6" stroke="#2a1d12" stroke-width="5" paint-order="stroke">il tavolo lungo</text>
+<text x="1030" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" text-anchor="middle" fill="#f6ecd6" stroke="#2a1d12" stroke-width="5" paint-order="stroke">il banco</text>
+<text x="1260" y="790" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" text-anchor="middle" fill="#f6ecd6" stroke="#2a1d12" stroke-width="5" paint-order="stroke">il Nido</text>
+<text x="1285" y="140" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" text-anchor="middle" fill="#f6ecd6" stroke="#2a1d12" stroke-width="5" paint-order="stroke">il Cantuccio</text>
+<text x="700" y="100" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" text-anchor="middle" fill="#f6ecd6" stroke="#2a1d12" stroke-width="5" paint-order="stroke">la galleria</text>
+<text x="1550" y="260" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" text-anchor="middle" fill="#f6ecd6" stroke="#2a1d12" stroke-width="5" paint-order="stroke">il cortile</text>
+<text x="1784" y="1184" font-family="Georgia, serif" font-size="18" text-anchor="end" fill="#f6ecd6" opacity="0.8">Il Miliario Storto · CC BY 4.0</text>
+</svg>
